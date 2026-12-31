@@ -1,31 +1,36 @@
 # Tự học ESG/GHG ngành lâm nghiệp & gỗ
 
-Lộ trình tự học 36 tháng để trở thành chuyên viên ESG/GHG trong ngành lâm nghiệp và chế biến gỗ tại Việt Nam.
+Lộ trình tự học 36 tháng để trở thành chuyên gia kiểm kê ESG/GHG trong ngành lâm nghiệp và chế biến gỗ tại Việt Nam.
 
-## Nội dung
+## Lộ trình: 18 học phần, 6 giai đoạn
 
-- **20 học phần trong 6 giai đoạn**, học phần trước là nền cho học phần sau:
-  1. Nền tảng ESG & khí hậu
-  2. Tuân thủ chuỗi cung ứng gỗ & rừng (FSC, PEFC/VFCS, VNTLAS, EUDR)
-  3. Vận hành ESG trong doanh nghiệp (IFC PS, ISO 14001, xã hội, đa dạng sinh học, nhà cung cấp)
-  4. Kiểm kê KNK doanh nghiệp & carbon rừng (GHG Protocol, MRV, FLAG)
-  5. Dấu chân carbon, LCA & phân tích dữ liệu (tín chỉ carbon, ISO 14067, Excel, Power BI, QGIS)
-  6. Thực hành nghề nghiệp & chiến lược ESG (báo cáo, thẩm tra, tài chính bền vững, bài tập lớn)
-- **Trang chủ:** bản đồ hành trình 20 điểm dừng (bấm để vào học phần), thẻ tiến độ, thanh 6 giai đoạn (bấm để nhảy tới giai đoạn), ba trụ cột nghề nghiệp, lộ trình dạng thẻ hoặc timeline 36 tháng.
-- **Mỗi học phần là một trang gồm 5 phần:** Tổng quan → Kiến thức → Tài liệu học (link văn bản, khóa học) → Thực hành → Sản phẩm & tự đánh giá, kèm khung ghi chú bên cạnh.
-- **Năng lực:** ma trận 9 vùng năng lực × 4 cấp và danh sách sản phẩm đã làm (tự cập nhật từ các ô đã tích).
-- **Nghề nghiệp, Sổ tay:** mức sẵn sàng cho 7 vị trí, ghi chú theo học phần.
+1. **Nền tảng:** ESG cơ bản & bản đồ chuẩn mực · Khí hậu & khí nhà kính cơ bản · Pháp luật môi trường Việt Nam
+2. **Hiểu ngành gỗ & chuỗi cung ứng:** Quản lý rừng bền vững & đa dạng sinh học · CoC & gỗ hợp pháp · EUDR
+3. **Dữ liệu ESG ngoài carbon:** IFC PS · Hệ thống quản lý môi trường nhà máy gỗ · Lao động & xã hội · ESG nhà cung cấp
+4. **Kiểm kê carbon (mỗi cấp đo học một lần):** Kiểm kê KNK doanh nghiệp · Rừng & đất trong kiểm kê KNK · Dấu chân carbon sản phẩm
+5. **Dữ liệu, báo cáo & thẩm định:** Hệ thống dữ liệu ESG/GHG · Báo cáo & thẩm định
+6. **Chuyên gia:** Mục tiêu & lộ trình giảm phát thải · Tín chỉ & dự án carbon rừng · Tài chính bền vững & bài tập lớn
+
+Mỗi học phần là một trang gồm 5 phần: Tổng quan → Kiến thức → Tài liệu học → Thực hành → Sản phẩm & tự đánh giá, kèm khung ghi chú.
+
+## Tài liệu học
+
+Chỉ dùng văn bản và tiêu chuẩn gốc:
+
+- Văn bản pháp luật và tiêu chuẩn Việt Nam (luật, nghị định, thông tư, QCVN, TCVN ISO 14064/14065/14066/14067/14068) – toàn văn hoặc tải bản gốc, chủ yếu từ luatmoitruong.vn và datafiles.chinhphu.vn.
+- Tiêu chuẩn và hướng dẫn quốc tế từ chính tổ chức ban hành (GHG Protocol, IPCC, FSC, PEFC, IFC, GRI, IFRS, SBTi, Verra, EUR-Lex…).
+- Khóa học của tổ chức ban hành (FAO, UN CC:Learn, IFC, GHG Protocol…) và công cụ chính thức.
 
 ## Đưa lên GitHub Pages
 
 1. Tải `index.html` và `README.md` vào thư mục gốc của repository (ghi đè bản cũ).
 2. **Settings → Pages → Deploy from a branch**, nhánh `main`, thư mục `/ (root)`, bấm **Save**.
-3. Sau 1–2 phút, trang chạy tại `https://<tên-tài-khoản>.github.io/<tên-repository>/`.
+3. Sau 1–2 phút, trang chạy tại `https://<tên-tài-khoản>.github.io/<tên-repository>/`. Nếu vẫn thấy bản cũ, bấm Ctrl+F5.
 
 ## Lưu dữ liệu
 
-Trên GitHub Pages, tiến độ và ghi chú lưu trong trình duyệt của người học. Vào **Sổ tay → Xuất dữ liệu** để sao lưu, **Nhập dữ liệu** để chuyển sang máy khác. Dữ liệu của các bản trước vẫn đọc được.
+Trên GitHub Pages, tiến độ và ghi chú lưu trong trình duyệt của người học. Vào **Sổ tay → Xuất dữ liệu** để sao lưu, **Nhập dữ liệu** để chuyển sang máy khác. Tiến độ của các học phần cũ đã gộp được tự chuyển sang học phần mới.
 
 ## Lưu ý
 
-Văn bản và tiêu chuẩn cập nhật đến 31/12/2026; hãy mở bản mới nhất trước khi áp dụng. Phí khóa học có thể thay đổi. Số liệu trong bài tập và tình huống là giả định.
+Văn bản và tiêu chuẩn cập nhật đến 31/12/2026; hãy kiểm tra bản mới nhất trước khi áp dụng. Một số tiêu chuẩn ISO chỉ có bản tra cứu, bản đầy đủ phải mua. Số liệu trong bài tập và tình huống là giả định.
