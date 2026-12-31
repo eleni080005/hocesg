@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tự học ESG/GHG lâm nghiệp</title>
+<meta name="claude:search" content="Trang tự học lộ trình chuyên gia ESG/GHG ngành lâm nghiệp và gỗ tại Việt Nam: 17 học phần trong 6 chặng, từ nền tảng ESG và khí hậu, gỗ hợp pháp, FSC, PEFC, EUDR, IFC Performance Standards tới kiểm kê khí nhà kính, carbon rừng và tín chỉ. Trang chủ là bản đồ hành trình minh họa; bấm một học phần để mở trang bài học riêng với 4 bước (kiến thức, văn bản, chứng chỉ, case study) và sổ ghi chú cá nhân bên cạnh. Có trang lộ trình chứng chỉ, thư viện văn bản và sổ tay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f2,#0b1712);--card:light-dark(#ffffff,#13241c);--ink:light-dark(#10231b,#e6f0ea);--mute:light-dark(#56685f,#93a89c);--line:light-dark(#dde5df,#24382e);--forest:#0e3b2e;--soft:light-dark(#e9f1ec,#0f1f18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,h4{line-height:1.15;margin:0;font-weight:700}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:20px}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--forest);color:#eef7f1;padding:16px 0 0;overflow:hidden}
+.bar1{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;padding-bottom:6px}
+.logo{font-weight:700;font-size:18px;display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo i{width:32px;height:32px;border-radius:9px;background:#2fd17e;display:grid;place-items:center;color:#0e3b2e;font-style:normal;font-size:13px;font-weight:700}
+.nav{display:flex;gap:4px;overflow-x:auto;margin-right:auto}
+.nav a{color:#cfe6d8;text-decoration:none;padding:10px 14px;border-radius:22px;white-space:nowrap}
+.nav a:hover{background:#ffffff1a;color:#fff}
+.nav a[aria-current=page]{background:#ffffff26;color:#fff}
+.acct{display:flex;align-items:center;gap:8px;background:#ffffff17;border-radius:22px;padding:5px 14px 5px 5px;font-size:13px;color:#dcefe4;max-width:100%}
+.acct i{width:30px;height:30px;border-radius:50%;background:#ffd166;color:#10231b;display:grid;place-items:center;font-style:normal;font-weight:700;flex:none}
+.acct b{color:#fff;font-weight:600}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;align-items:center;padding:26px 0 6px}
+.hero h1{font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:#ffd166}
+.hero p{color:#bcd6c7;max-width:60ch;margin:14px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips span{background:#ffffff17;border-radius:14px;padding:4px 12px;font-size:13px;color:#dcefe4}
+.chips span b{color:#ffd166;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{min-height:46px;padding:10px 20px;border-radius:24px;border:0;cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.y{background:#ffd166;color:#10231b}.btn.y:hover{background:#ffdf8a}
+.btn.g{background:#ffffff1f;color:#fff}.btn.g:hover{background:#ffffff33}
+.btn.k{background:var(--ink);color:var(--bg)}
+.btn.o{background:var(--card);border:1.5px solid var(--line);color:var(--ink)}
+.nextn{color:#bcd6c7;font-size:14px;margin-top:10px}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:#ffffff12;border-radius:22px;padding:22px}
+.ring{--p:0;width:132px;height:132px;border-radius:50%;background:conic-gradient(#2fd17e calc(var(--p)*1%),#ffffff26 0);display:grid;place-items:center}
+.ring div{width:100px;height:100px;border-radius:50%;background:var(--forest);display:grid;place-items:center;text-align:center;line-height:1}
+.ring b{font-size:32px}.ring small{display:block;font-size:12px;color:#bcd6c7;margin-top:4px}
+.kpis{display:grid;gap:10px}
+.kpis div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #ffffff1f;padding-bottom:8px}
+.kpis div:last-child{border:0;padding:0}
+.kpis span{color:#bcd6c7;font-size:14px}.kpis b{font-size:18px}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}}
+@media(max-width:420px){.score{grid-template-columns:1fr;justify-items:center}.kpis{width:100%}}
+.mapwrap{margin-top:12px;overflow-x:auto;scrollbar-width:thin}
+.map{display:block;width:100%;min-width:980px;height:auto}
+.map .ms{cursor:pointer}
+.map .ms:hover circle.dot,.map .ms:focus circle.dot{stroke-width:6}
+.map .pulse{animation:pl 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(2.2)}}
+.maphint{font-size:13px;color:#9fc3ae;padding:6px 0 0;display:none}
+@media(max-width:980px){.maphint{display:block}}
+.store{font-size:13px;color:#9fc3ae;padding:8px 0 18px}
+.store b{color:#fff;font-weight:600}
+body:not(.home) .hhome{display:none}
+body:not(.home) .hero{padding-bottom:10px}
+</style>
+<header class="hero">
+ <div class="w">
+  <div class="bar1">
+   <a class="logo" href="#trang-chu"><i>CO₂</i>ESG/GHG lâm nghiệp</a>
+   <nav class="nav" aria-label="Mục"><a href="#lo-trinh" data-nav="home">Lộ trình</a><a href="#chung-chi" data-nav="cert">Chứng chỉ</a><a href="#thu-vien" data-nav="lib">Thư viện</a><a href="#so-tay" data-nav="notes">Sổ tay</a></nav>
+   <div class="acct" id="acct"><i id="acctI">…</i><span id="acctT">Đang kiểm tra tài khoản…</span></div>
+  </div>
+  <div class="hhome">
+   <div class="hgrid">
+    <div>
+     <h1>Từ kỹ sư lâm sinh tới <em>chuyên gia ESG/GHG ngành gỗ</em></h1>
+     <p>17 học phần, 6 chặng, khoảng 36 tháng, đi từ nền tảng tới chuyên sâu: học phần trước là nền cho học phần sau. Mỗi học phần có 4 bước: nắm kiến thức cơ bản qua hình minh họa, đọc văn bản, học khóa có chứng chỉ, rồi giải case study sát thực tế doanh nghiệp gỗ.</p>
+     <div class="chips"><span><b>Người học:</b> kỹ sư lâm sinh, thực tập sinh ESG</span><span><b>Bối cảnh:</b> chế biến & nhập khẩu gỗ, có FSC, nhà đầu tư TAFF2 (New Forests)</span><span><b>Bỏ qua:</b> lâm sinh cơ bản, chỉ học phần nâng cao</span></div>
+     <div class="cta"><button class="btn y" id="nextBtn" type="button">Bắt đầu học phần đầu tiên →</button><a class="btn g" href="#chung-chi">Lộ trình chứng chỉ</a></div>
+     <div class="nextn" id="nextName"></div>
+    </div>
+    <div class="score">
+     <div class="ring" id="ring"><div><span><b id="pct">0%</b><small>hoàn thành</small></span></div></div>
+     <div class="kpis">
+      <div><span>Bước đã xong</span><b id="sDone">0/60</b></div>
+      <div><span>Học phần xong</span><b id="sMod">0/15</b></div>
+      <div><span>Chứng chỉ / khóa đã xong</span><b id="sCert">0</b></div>
+      <div><span>Giờ học còn lại</span><b id="sHrs">0</b></div>
+     </div>
+    </div>
+   </div>
+   <div class="mapwrap"><svg class="map" id="map" viewBox="0 0 1200 330" role="img" aria-label="Bản đồ hành trình 17 học phần"></svg></div>
+   <div class="maphint">Kéo ngang để xem hết bản đồ →</div>
+   <div class="store" id="store">Đang kết nối nơi lưu tiến độ…</div>
+  </div>
+ </div>
+</header>
+
+<style>
+.sec{padding:48px 0}
+.sec h2{font-size:clamp(26px,3.6vw,36px)}
+.sub{color:var(--mute);margin:8px 0 22px;max-width:72ch}
+.empty{color:var(--mute);padding:20px 0}
+.toolrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.toolrow input{min-height:46px;font-size:16px;padding:8px 16px;border:1.5px solid var(--line);border-radius:24px;background:var(--card);flex:1 1 280px;max-width:460px}
+.stage{display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;padding:22px 0;border-top:1px solid var(--line)}
+.stage:first-of-type{border-top:0}
+.sl{display:flex;flex-direction:column;gap:6px}
+.sl .badge{align-self:flex-start;color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:14px}
+.sl h3{font-size:19px}
+.sl p{margin:0;color:var(--mute);font-size:14px}
+.sl .pb{margin-top:6px}
+.sl small{font-size:13px;color:var(--mute)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;align-content:start}
+.mc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border:0;border-radius:16px;padding:14px;text-align:left;cursor:pointer;text-decoration:none;box-shadow:0 1px 2px #0000000d,0 4px 14px #00000008;transition:transform .15s,box-shadow .15s}
+.mc:hover{transform:translateY(-2px);box-shadow:0 8px 22px #00000014}
+.mc .no{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:17px;border:3px solid}
+.mc b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.mc small{display:block;color:var(--mute);font-size:12px;margin-top:4px}
+.mc.dim{opacity:.35}
+.dots{display:flex;gap:5px;margin-top:8px}
+.dots i{width:20px;height:6px;border-radius:3px;background:var(--line)}
+.pb{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.pb i{display:block;height:100%;border-radius:3px;transition:width .4s}
+@media(max-width:760px){.stage{grid-template-columns:1fr;gap:12px}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:10px}
+.tile{display:block;text-decoration:none;background:var(--card);border-radius:18px;padding:18px;box-shadow:0 1px 2px #0000000d}
+.tile:hover{outline:2px solid #1fa463}
+.tile b{display:block;font-size:17px}
+.tile span{color:var(--mute);font-size:14px}
+.tile strong{display:block;font-size:30px;margin-top:6px}
+</style>
+<main id="vHome">
+<section class="sec" id="lo-trinh"><div class="w">
+ <h2>Lộ trình học</h2>
+ <p class="sub">Học theo thứ tự từ trên xuống: mỗi học phần dùng kiến thức của học phần trước nó. Bấm vào một học phần để mở trang bài học; 4 vạch nhỏ là 4 bước: kiến thức → văn bản → chứng chỉ → case study.</p>
+ <div class="toolrow"><input id="q" type="search" placeholder="Tìm học phần: EUDR, FSC, IFC, FLAG, tín chỉ…" aria-label="Tìm học phần"><span id="qn" style="color:var(--mute);font-size:14px"></span></div>
+ <div id="stages"></div>
+ <div class="tiles">
+  <a class="tile" href="#chung-chi"><b>Lộ trình chứng chỉ</b><span>27 khóa theo thứ tự học, ghi rõ miễn phí hay trả phí</span><strong id="tCert">0/27</strong></a>
+  <a class="tile" href="#thu-vien"><b>Thư viện văn bản</b><span>Nghị định, thông tư, tiêu chuẩn, công cụ</span><strong id="tLib">0</strong></a>
+  <a class="tile" href="#so-tay"><b>Sổ tay của bạn</b><span>Ghi chú của mọi học phần</span><strong id="tNote">0</strong></a>
+ </div>
+</div></section>
+</main>
+
+<style>
+.lh-band{padding:26px 0 22px;color:#10231b}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;margin-bottom:12px}
+.crumb a{text-decoration:none;font-weight:600}
+.crumb a:hover{text-decoration:underline}
+.lh-band h1{font-size:clamp(26px,3.6vw,38px);max-width:26ch}
+.lh-band p{max-width:72ch;margin:10px 0 0;opacity:.9}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta span{background:#ffffffb8;border-radius:12px;padding:3px 12px;font-size:13px;font-weight:500}
+.pre{margin-top:12px;font-size:14px;display:grid;gap:4px}
+.pre a{font-weight:600}
+.pre b{font-weight:700}
+.lgrid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start;padding:22px 0 60px}
+@media(max-width:1000px){.lgrid{grid-template-columns:1fr}}
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 18px}
+.sp{border:0;background:var(--card);border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer;display:flex;gap:10px;align-items:center;min-height:56px;box-shadow:0 1px 2px #0000000d}
+.sp em{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;flex:none;background:var(--line);color:var(--ink)}
+.sp span{font-size:14px;font-weight:600;line-height:1.2}
+.sp[aria-current=step]{outline:2.5px solid var(--c)}
+.sp.ok em{background:var(--c);color:#fff}
+@media(max-width:620px){.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pane{background:var(--card);border-radius:20px;padding:22px;box-shadow:0 1px 2px #0000000d}
+.pane h3{font-size:20px;margin-bottom:4px}
+.pane .hint{color:var(--mute);font-size:14px;margin:0 0 14px}
+.pane h4{font-size:16px;margin:20px 0 10px}
+.lk{display:flex;gap:12px;align-items:center;text-decoration:none;padding:12px 14px;border-radius:14px;background:var(--bg);margin-bottom:8px}
+.lk:hover{outline:2px solid var(--c)}
+.lk::after{content:"↗";margin-left:auto;color:var(--mute)}
+.lk small{display:block;color:var(--mute);font-size:13px}
+.tag{flex:none;font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;background:var(--line);color:var(--ink)}
+.tag.VN{background:#da251d;color:#fff}.tag.EU{background:#1f4fbf;color:#fff}
+.course{background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:start}
+.course a{font-weight:600;text-decoration:none}.course a:hover{text-decoration:underline}
+.course small{display:block;color:var(--mute);font-size:13px;margin:2px 0}
+.cn{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:12px}
+.ck{width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+.ck input{appearance:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);cursor:pointer;display:grid;place-items:center;margin:0;transition:background .15s;background:var(--card)}
+.ck input:checked{background:#1fa463;border-color:#1fa463}
+.ck input:checked::after{content:"✓";color:#fff;font-size:15px;font-weight:700}
+.cost{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:12px;white-space:nowrap}
+.cost.free{background:#d3f2e1;color:#0d5c33}.cost.audit{background:#ffeac2;color:#6b4300}.cost.paid{background:#fbd6d9;color:#8a1d27}.cost.check{background:#e6e9e7;color:#3b4740}
+.defs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.def{background:var(--bg);border-radius:14px;padding:12px 14px;position:relative}
+.def b{display:block;color:var(--c);margin-bottom:4px;padding-right:56px}
+.def span{font-size:14px}
+.addn{position:absolute;top:8px;right:8px;border:0;border-radius:12px;background:var(--card);color:var(--mute);font-size:12px;font-weight:600;padding:4px 8px;cursor:pointer;min-height:30px}
+.addn:hover{color:var(--c)}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;padding:6px 0;border-bottom:1px dashed var(--line)}
+.li .addn{position:static}
+.tl{list-style:none;padding:0;margin:0;counter-reset:s}
+.tl li{position:relative;padding:4px 0 14px 46px;counter-increment:s;margin:0}
+.tl li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.tl li::after{content:"";position:absolute;left:15px;top:34px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child::after{display:none}
+.case .sce{background:var(--soft);border-radius:12px;padding:12px 14px;margin:10px 0}
+.case ol{padding-left:22px;margin:8px 0}.case li{margin:6px 0}
+.case details{margin-top:12px;background:#fff3cd;color:#3d3315;border-radius:12px;padding:10px 14px}
+.case summary{cursor:pointer;font-weight:600;min-height:28px}
+.callout{background:#fff3cd;color:#3d3315;border-radius:14px;padding:12px 16px;margin-bottom:16px;font-size:15px}
+.navb{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.navb .btn{flex:1 1 220px;justify-content:center}
+.btn.c{background:var(--c);color:#fff}
+.mnav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.mnav a{display:block;text-decoration:none;background:var(--card);border-radius:16px;padding:14px 16px;box-shadow:0 1px 2px #0000000d}
+.mnav a:hover{outline:2px solid var(--c)}
+.mnav small{color:var(--mute);font-size:13px}
+.mnav b{display:block;font-weight:600}
+.mnav a:last-child{text-align:right}
+.side{position:sticky;top:16px;display:flex;flex-direction:column;gap:14px}
+@media(max-width:1000px){.side{position:static}}
+.box{background:var(--card);border-radius:20px;padding:18px;box-shadow:0 1px 2px #0000000d}
+.box h3{font-size:17px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.box h3 small{font-size:12px;color:var(--mute);font-weight:500}
+.who{display:flex;gap:10px;align-items:center;font-size:14px}
+.who i{width:36px;height:36px;border-radius:50%;background:#ffd166;color:#10231b;display:grid;place-items:center;font-style:normal;font-weight:700;flex:none}
+.who small{display:block;color:var(--mute);font-size:12px}
+.nt{width:100%;min-height:300px;font-size:16px;line-height:1.55;padding:14px;border:1.5px solid var(--line);border-radius:14px;background:#fffbea;color:#2b2414;resize:vertical}
+.ntbar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-top:8px;font-size:12px;color:var(--mute)}
+.ntbar button{border:0;background:var(--bg);border-radius:12px;padding:6px 12px;cursor:pointer;font-weight:600;font-size:13px;min-height:36px}
+.chk{display:flex;flex-direction:column;gap:2px}
+.chk button{display:flex;gap:10px;align-items:center;border:0;background:none;text-align:left;cursor:pointer;padding:6px 0;min-height:40px;font-size:14px}
+.chk em{font-style:normal;width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.chk .ok em{background:var(--c);border-color:var(--c);color:#fff}
+.fab{position:fixed;right:16px;bottom:16px;z-index:10;display:none;box-shadow:0 8px 24px #0003}
+@media(max-width:1000px){body.lesson .fab{display:inline-flex}}
+</style>
+<main id="vLesson" hidden>
+ <div class="lh-band" id="lBand"><div class="w">
+  <nav class="crumb" aria-label="Đường dẫn"><a href="#lo-trinh">← Lộ trình</a><span>/</span><span id="lCrumb"></span></nav>
+  <h1 id="lTitle"></h1><p id="lWhy"></p><div class="meta" id="lMeta"></div><div class="pre" id="lPre"></div>
+ </div></div>
+ <div class="w"><div class="lgrid">
+  <div>
+   <div id="lFig"></div>
+   <div class="stepper" id="lStep" role="tablist" aria-label="4 bước học"></div>
+   <div class="pane" id="lPane" role="tabpanel"></div>
+   <div class="mnav" id="lNav"></div>
+  </div>
+  <aside class="side" aria-label="Sổ ghi chú">
+   <div class="box"><div class="who"><i id="wI">…</i><div><b id="wN">Đang kiểm tra tài khoản…</b><small id="wS"></small></div></div></div>
+   <div class="box" id="noteBox"><h3 style="display:block">Ghi chú học phần <span id="nNo"></span></h3><div id="nSaved" style="font-size:12px;color:var(--mute);margin:-4px 0 8px;min-height:18px"></div>
+    <textarea class="nt" id="nt" placeholder="Ghi lại điều bạn vừa học, câu hỏi còn vướng, việc cần làm tại công ty…&#10;&#10;Mẹo: bấm “+ Ghi” cạnh khái niệm hoặc bước thực hiện để chép nhanh vào đây."></textarea>
+    <div class="ntbar"><span id="nCount">0 ký tự</span><span><button type="button" id="nStamp">+ Ngày giờ</button> <button type="button" id="nCopy">Sao chép</button></span></div>
+   </div>
+   <div class="box"><h3>Tiến độ học phần</h3><div class="chk" id="lChk"></div></div>
+  </aside>
+ </div></div>
+ <button type="button" class="btn k fab" id="fab">✎ Ghi chú</button>
+</main>
+
+<style>
+.goals{display:grid;gap:18px}
+.goal{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 1px 2px #0000000d}
+.goal header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:baseline;margin-bottom:6px}
+.goal h3{font-size:19px}
+.goal .gm{font-size:13px;font-weight:600;color:var(--mute)}
+.goal p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.crow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.crow.off{display:none}
+.crow a{text-decoration:none;font-weight:600}
+.crow a:hover{text-decoration:underline}
+.crow small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:560px){.crow{grid-template-columns:44px minmax(0,1fr)}.crow .cost{grid-column:2;justify-self:start}}
+.chip{min-height:44px;padding:8px 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.libg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.libc{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 1px 2px #0000000d}
+.libc h3{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.libc h3 i{width:12px;height:12px;border-radius:4px;flex:none}
+.libc a{display:block;text-decoration:none;padding:9px 0;border-top:1px solid var(--line)}
+.libc a:hover b{text-decoration:underline}
+.libc b{font-weight:600}
+.libc span{display:block;font-size:13px;color:var(--mute)}
+.nb{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.nbi{display:block;text-decoration:none;background:#fff7d6;color:#2b2414;border-radius:16px;padding:16px;box-shadow:0 2px 8px #0000000f}
+.nbi:hover{outline:2px solid #f59e0b}
+.nbi h4{font-size:14px;margin:0 0 6px;color:#6b5a1e}
+.nbi p{margin:0;white-space:pre-wrap;max-height:12em;overflow:hidden}
+.nbi small{display:block;margin-top:8px;color:#8a7a45;font-size:12px}
+.sa{display:none}body.standalone .sa{display:inline-flex}
+</style>
+<main id="vCert" hidden><section class="sec"><div class="w">
+ <h2>Lộ trình chứng chỉ theo mục tiêu</h2>
+ <p class="sub">Học khóa miễn phí trước để có nền, rồi mới đầu tư khóa trả phí cấp chứng chỉ auditor. Mức phí chỉ ghi khi trang khóa học có công bố; hãy kiểm tra lại trước khi đăng ký. Tick khi bạn đã hoàn thành khóa.</p>
+ <div class="toolrow"><button type="button" class="chip" id="freeOnly" aria-pressed="false">Chỉ hiện khóa miễn phí</button><span style="font-size:13px"><span class="cost free">Miễn phí</span> <span class="cost audit">Học miễn phí · cert trả phí</span> <span class="cost paid">Trả phí</span> <span class="cost check">Kiểm tra phí</span></span></div>
+ <div class="goals" id="goals"></div>
+</div></section></main>
+
+<main id="vLib" hidden><section class="sec"><div class="w">
+ <h2>Thư viện văn bản & nguồn</h2>
+ <p class="sub">Gom từ 17 học phần, không trùng lặp. Ưu tiên văn bản gốc; bài báo chỉ để nắm tin nhanh. Văn bản cập nhật đến 30/12/2026.</p>
+ <div class="libg" id="lib"></div>
+</div></section></main>
+
+<main id="vNotes" hidden><section class="sec"><div class="w">
+ <h2>Sổ tay của bạn</h2>
+ <p class="sub" id="nbSub">Ghi chú của mọi học phần gom về đây. Bấm một ghi chú để mở lại bài học.</p>
+ <div class="toolrow"><button class="btn k" id="copyAll" type="button">Sao chép tất cả ghi chú</button><button class="btn o sa" id="expData" type="button">Xuất dữ liệu (.json)</button><label class="btn o sa" for="impFile" style="cursor:pointer">Nhập dữ liệu</label><input type="file" id="impFile" accept="application/json,.json" hidden><span id="copyMsg" style="color:var(--mute);font-size:14px"></span></div>
+ <div class="nb" id="nb"></div>
+</div></section></main>
+
+<footer style="background:var(--forest);color:#bcd6c7;padding:30px 0 44px;font-size:14px"><div class="w">
+ Văn bản cập nhật đến 30/12/2026; trước khi học sâu, hãy mở bản hợp nhất mới nhất trên trang cơ quan ban hành. Số liệu trong case study và hình minh họa là giả định để luyện tập. Ghi chú và tiến độ lưu riêng cho từng người: trong tài khoản Claude khi mở trên Claude, hoặc trong trình duyệt của bạn khi mở ở nơi khác.
+</div></footer>
+
+<style>
+/* figures */
+.fchain{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.fc{flex:1 1 110px;background:var(--p);border-radius:12px;padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px}
+.fc em{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+.fc strong{font-size:14px}.fc span{font-size:12px;color:#3b4740}
+.far{align-self:center;color:var(--c);font-weight:700;font-style:normal}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}
+.fg{background:var(--p);border-radius:12px;padding:10px 12px}
+.fg strong{display:block;color:var(--c);font-size:15px}.fg span{font-size:13px}
+.fsteps{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(96px,1fr);gap:8px;align-items:end;min-width:520px}
+.fs{background:var(--p);border-radius:12px 12px 4px 4px;padding:10px;display:flex;flex-direction:column;justify-content:flex-start;gap:4px;border-bottom:4px solid var(--c)}
+.fs strong{font-size:14px}.fs span{font-size:12px;color:#3b4740}
+.fbars .br{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:10px;align-items:center;margin:6px 0;font-size:13px}
+.fbars .bt{height:18px;border-radius:4px;background:var(--c)}
+.fbars .neg{background:#1fa463}
+.fcoc .in{display:flex;height:40px;border-radius:10px;overflow:hidden;font-size:12px;font-weight:600;color:#fff}
+.fcoc .in div{display:grid;place-items:center;text-align:center;padding:0 4px}
+.fcoc .outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px;margin-top:12px}
+.fcoc .o{background:var(--p);border-radius:12px;padding:10px 12px;font-size:13px}
+.fcoc .o strong{display:block;font-size:14px;color:var(--c)}
+.cap{font-size:12px;color:#56685f;margin-top:8px}
+.fol{margin:10px 0 0;padding-left:20px;font-size:13px;columns:2;column-gap:24px}
+@media(max-width:560px){.fol{columns:1}.fbars .br{grid-template-columns:110px minmax(0,1fr) 56px}}
+
+.fig{background:#fff;color:#10231b;border-radius:20px;padding:16px;margin:0 0 16px;box-shadow:0 1px 2px #0000000d}
+.fig h4{font-size:14px;margin:0 0 10px;font-weight:600;color:#56685f}
+.figs{overflow-x:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140px);background:#10231b;color:#fff;padding:14px 22px;border-radius:30px;z-index:30;font-weight:600;transition:transform .3s;box-shadow:0 10px 30px #0004;max-width:calc(100% - 32px);text-align:center}
+.toast.on{transform:translate(-50%,0)}
+</style>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const ST=[
+ {n:1,t:'Nền tảng ESG & khí hậu',m:'T1–2',c:'#0f8b8d',p:'#d2f0f0',g:'Nắm ngôn ngữ chung: ESG, bản đồ tiêu chuẩn ngành gỗ, khí nhà kính và chính sách carbon Việt Nam.'},
+ {n:2,t:'Gỗ hợp pháp & chứng chỉ rừng',m:'T3–7',c:'#1fa463',p:'#d3f2e1',g:'Đọc được hồ sơ pháp lý và chứng chỉ FSC/PEFC của mọi lô gỗ, từ lô rừng tới nhà máy.'},
+ {n:3,t:'EUDR & thị trường xuất khẩu',m:'T8–11',c:'#3a86ff',p:'#dbe8ff',g:'Tự lập gói dữ liệu EUDR và thẩm định gỗ theo yêu cầu từng thị trường.'},
+ {n:4,t:'Quản lý môi trường – xã hội theo IFC',m:'T12–17',c:'#f59e0b',p:'#ffeac2',g:'Vận hành ESDD → ESAP → ESMS, quản lý rủi ro xã hội và đa dạng sinh học.'},
+ {n:5,t:'GHG & carbon lâm nghiệp',m:'T18–27',c:'#e8505b',p:'#fbd6d9',g:'Kiểm kê KNK nhà máy, đo tính carbon rừng, dấu chân carbon sản phẩm, tín chỉ carbon rừng.'},
+ {n:6,t:'Báo cáo, đánh giá & chiến lược',m:'T28–36',c:'#7c5cff',p:'#e4dcff',g:'Tổng hợp dữ liệu thành báo cáo ESG, đánh giá độc lập và gắn ESG vào kế hoạch kinh doanh.'}
+];
+
+// Khóa học & chứng chỉ. cost: free | audit (học miễn phí, cert trả phí) | paid | check (cần kiểm tra phí)
+const C={
+ fao1472:{t:'Agrifood systems solutions for halting deforestation',by:'FAO eLearning Academy',u:'https://elearning.fao.org/course/view.php?id=1472',cost:'free',cert:'Khóa có chứng nhận (certified course)',h:'~2 giờ, 3 bài'},
+ fao650:{t:'The national GHG inventory for land use',by:'FAO eLearning Academy',u:'https://elearning.fao.org/course/view.php?id=650',cost:'free',cert:'Trang khóa học không ghi rõ chứng nhận: xem mục Certification của FAO',h:'15 giờ, 11 bài (có bài gỗ khai thác HWP)'},
+ faofmca:{t:'Forest monitoring for climate action (chuỗi khóa)',by:'FAO eLearning Academy',u:'https://elearning.fao.org/course/FMCA-series-en',cost:'free',cert:'Digital badge sau bài kiểm tra cuối mỗi khóa',h:'1,5 giờ/khóa'},
+ faosepal:{t:'Forest and land monitoring for climate action – SEPAL',by:'FAO',u:'https://www.fao.org/in-action/sepal/certified-course',cost:'free',cert:'Khóa có chứng nhận, học theo tốc độ riêng',h:'nhiều module'},
+ fao1424:{t:'Biodiversity and agrifood systems – Introduction',by:'FAO eLearning Academy',u:'https://elearning.fao.org/course/view.php?id=1424',cost:'free',cert:'Kiểm tra mục Certification trên trang khóa',h:'4 bài × 20–25 phút'},
+ uncc:{t:'Introductory e-course on climate change',by:'UN CC:Learn',u:'https://www.uncclearn.org/courses/introductory-e-course-on-climate-change/',cost:'free',cert:'Chứng chỉ hoàn thành',h:'vài giờ'},
+ redd:{t:'Fundamentals on REDD+ (REDD+ Academy)',by:'UN CC:Learn · UN-REDD',u:'https://uncclearn.org/courses/fundamentals-on-redd',cost:'free',cert:'Đạt 6 quiz → 6 badge → chứng chỉ hoàn thành',h:'6 module'},
+ wur:{t:'Deforestation-Free Supply Chain Management & EUDR Compliance',by:'Wageningen University & Research',u:'https://e-academy.wur.nl/courses/course-v1:WUR+FNP90040+2026_10/',cost:'audit',cert:'Học miễn phí (audit); chứng chỉ WUR ở track trả phí',h:'5 module'},
+ afi:{t:'AFi e-learning: chuỗi cung ứng không phá rừng, không chuyển đổi, tôn trọng nhân quyền',by:'Accountability Framework initiative',u:'https://accountability-framework.org/resources/afi-e-learning-platform',cost:'free',cert:'Miễn phí; kiểm tra chứng nhận trên nền tảng',h:'nhiều module ngắn'},
+ atingi:{t:'Thẩm định nhân quyền & môi trường (HREDD) cho nhà cung cấp',by:'GIZ · nền tảng atingi',u:'https://www.csr-in-deutschland.de/EN/Services/News/free-online-course-on-sustainable-supply-chains-for-suppliers.html',cost:'free',cert:'Chứng chỉ chính thức sau bài kiểm tra cuối',h:'tự học'},
+ ifcps1:{t:'IFC Performance Standard 1: An Overview',by:'IFC',u:'https://www.firstforsustainability.org/resource/overview-ifc-performance-standard-1',cost:'free',cert:'Badge Credly của IFC',h:'tự học'},
+ ifcrisk:{t:'IFC PS1: Identifying Environmental & Social Risks and Impacts',by:'IFC',u:'https://firstforsustainability.org/resource/identifying-environmental-social-risks-and-impacts',cost:'free',cert:'Badge Credly của IFC',h:'tự học, có case study'},
+ ifcesms:{t:'IFC PS1: The Elements of an ESMS',by:'IFC',u:'https://www.credly.com/org/ifc/badge/ifc-performance-standards-1-the-elements-of-an-envi',cost:'free',cert:'Badge Credly khi hoàn thành module',h:'tự học'},
+ mesp:{t:'Managing Environmental and Social Performance',by:'World Bank Academy · IFC',u:'https://www.worldbank.org/en/olc/course/45920',cost:'free',cert:'Kiểm tra chứng nhận trên trang khóa',h:'1 giờ'},
+ ifrswb:{t:'IFRS Sustainability Disclosure Standards',by:'World Bank Academy · ISSB',u:'https://academy.worldbank.org/en/planet/environment/ifrs-sustainability-disclosure-standards',cost:'free',cert:'Kiểm tra chứng nhận trên trang khóa',h:'3,5 giờ'},
+ ifrskh:{t:'4 module e-learning về ISSB',by:'IFRS Foundation',u:'https://www.ifrs.org/sustainability/knowledge-hub/courses.html',cost:'free',cert:'Có chứng nhận hoàn thành',h:'tự học'},
+ ghgp:{t:'GHG Protocol e-learning (Corporate, Scope 3, Product)',by:'GHG Protocol',u:'https://ghgprotocol.org/e-learning',cost:'audit',cert:'Webinar Corporate miễn phí; khóa Scope 3, Product có phí và chứng nhận',h:'tùy khóa'},
+ gri:{t:'GRI Academy – Certified Sustainability Professional',by:'GRI',u:'https://www.globalreporting.org/reporting-support/education/gri-academy/',cost:'paid',cert:'Chứng chỉ GRI',h:'nhiều khóa'},
+ fsa:{t:'FSA Credential (báo cáo bền vững cho nhà đầu tư)',by:'IFRS Foundation',u:'https://www.ifrs.org/products-and-services/sustainability-products-and-services/fsa-credential/',cost:'paid',cert:'Chứng chỉ nâng cao',h:'2 cấp độ'},
+ fsccoc:{t:'FSC Chain of Custody Online Training (FSC-STD-40-004)',by:'FSC Deutschland',u:'https://www.fsc-deutschland.de/schulungen/coc-en/',cost:'paid',cert:'Chứng nhận tự động sau bài test (90 ngày)',h:'9 unit (bản auditor 10 unit ~6,5 giờ)'},
+ pefccoc:{t:'PEFC Chain of Custody & EUDR DDS initial training',by:'PEFC',u:'https://pefc.org/events-training/chain-of-custody-eudr-initial-training-uk-2',cost:'paid',cert:'Đạt test online → chứng chỉ đào tạo được PEFC công nhận',h:'2 ngày online'},
+ pefcfurn:{t:'PEFC chain of custody course cho chuỗi đồ gỗ',by:'PEFC',u:'https://furniture.pefc.org/training/chain-of-custody-training',cost:'check',cert:'Kiểm tra trên trang khóa',h:'10 module'},
+ pbn:{t:'FSC Expert Course (Forest Management / Chain of Custody)',by:'Preferred by Nature',u:'https://www.preferredbynature.org/node/1200',cost:'paid',cert:'Chứng chỉ đào tạo auditor FSC (khi đạt bài thi)',h:'3–4 ngày + online'},
+ soil:{t:'FSC Chain of Custody course (FSC-PRO-20-004)',by:'Soil Association',u:'https://www.soilassociation.org/for-business/soil-association-certification/fsc-and-pefc-certification/training-courses-and-services/fsc-chain-of-custody-course/',cost:'paid',cert:'Chứng chỉ đào tạo auditor FSC',h:'18–24 giờ online + 5 ngày'},
+ tuv:{t:'European Deforestation Regulation (EUDR)',by:'TÜV SÜD Academy',u:'https://www.tuvsud.com/en-us/store/academy-us/general-industry/sustainability-corporate-social-responsibility/11-28-25-0003',cost:'paid',cert:'Chứng nhận của TÜV SÜD Academy',h:'lớp trực tuyến'},
+ sgs:{t:'EUDR Introduction Training Course',by:'SGS',u:'https://www.sgs.com/en-id/services/european-union-deforestation-regulation-eudr-introduction-training-course',cost:'paid',cert:'Certificate of Completion sau bài đánh giá',h:'ngắn'},
+ iso14064:{t:'ISO 14064-1 / 14064-3 (kiểm kê & thẩm định KNK)',by:'Các tổ chức chứng nhận (BSI, SGS, BV, TÜV…)',u:'https://www.iso.org/standard/66453.html',cost:'paid',cert:'Chứng chỉ đào tạo của đơn vị tổ chức',h:'2–5 ngày'}
+};
+
+const G=[
+ {t:'Nền tảng ESG & khí hậu',m:'T1–2',c:['uncc','ifrskh','afi','ghgp'],why:'Học trước tiên: các khóa miễn phí này cho bạn ngôn ngữ chung để đọc mọi văn bản phía sau.'},
+ {t:'Chuyên viên EUDR, gỗ hợp pháp & chứng chỉ rừng',m:'T3–11',c:['fao1472','fsccoc','pefccoc','wur','faofmca','tuv','sgs'],why:'Học sau khi nắm VNTLAS và CoC: EUDR dựa trên cả tính hợp pháp lẫn truy xuất chuỗi hành trình.'},
+ {t:'Chuyên viên E&S theo chuẩn IFC',m:'T12–17',c:['ifcps1','ifcrisk','ifcesms','mesp','atingi','fao1424'],why:'Ngôn ngữ chung với nhà đầu tư (New Forests, ADB) và đội ESDD/ESAP.'},
+ {t:'GHG & carbon lâm nghiệp',m:'T18–27',c:['fao650','redd','faosepal','iso14064'],why:'Phần chuyên sâu nhất, nơi kỹ sư lâm sinh có lợi thế rõ nhất.'},
+ {t:'Báo cáo ESG cho nhà đầu tư & khách hàng',m:'T28–30',c:['ifrswb','gri','fsa'],why:'Học khi đã có dữ liệu từ các chặng trước để biến thành báo cáo.'},
+ {t:'Chuyên gia đánh giá độc lập',m:'T30–36',c:['pbn','soil','pefcfurn'],why:'Bước lên vai trò auditor/thẩm định, mở cửa nghề tư vấn và chứng nhận.'}
+];
+
+const M=[
+// ===== NỀN TẢNG =====
+{id:'nen-tang-esg',st:1,m:[1,1],h:15,s:'ESG cơ bản',t:'Nền tảng ESG & bản đồ tiêu chuẩn ngành gỗ',
+ why:'Trước khi đi vào từng tiêu chuẩn, cần một bản đồ chung: ESG là gì, vì sao khách hàng, nhà đầu tư và Nhà nước cùng yêu cầu, và FSC, PEFC, EUDR, IFC, GHG Protocol, GRI khớp với nhau ở đâu. Mọi học phần sau đều quay lại bản đồ này.',
+ fig:{type:'grid',title:'Bản đồ 6 nhóm yêu cầu với doanh nghiệp gỗ',items:[['Gỗ hợp pháp','VNTLAS, Lacey Act, Clean Wood Act'],['Quản lý rừng','FSC-FM, VFCS/PEFC'],['Chuỗi cung ứng','FSC/PEFC CoC, EUDR'],['Môi trường – xã hội','IFC PS1–8, amfori BSCI, IWAY'],['Khí hậu','GHG Protocol, ISO 14064, SBTi FLAG, NĐ 06'],['Báo cáo','GRI, IFRS S1/S2, TT 96/2020']]},
+ docs:[
+  ['GRI Standards (đọc GRI 1 và GRI 3 – chủ đề trọng yếu)','https://www.globalreporting.org/standards/','Tiêu chuẩn','Tải miễn phí'],
+  ['Accountability Framework – khung chuỗi cung ứng có trách nhiệm','https://accountability-framework.org','Hướng dẫn','Định nghĩa chung về không phá rừng, nhân quyền'],
+  ['IFRS S1/S2 (ISSB)','https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/','Tiêu chuẩn','Góc nhìn nhà đầu tư'],
+  ['New Forests: TAFF2 đầu tư vào Tavico (PDF)','https://newforests.com/wp-content/uploads/2025/06/Media-Release-New-Forests-makes-first-investment-in-Vietnam.pdf','Nhà đầu tư','Vì sao nhà đầu tư lâm nghiệp yêu cầu ESG'],
+  ['Thông tư 96/2020/TT-BTC (công bố thông tin)','https://thuvienphapluat.vn/van-ban/Chung-khoan/Circular-96-2020-TT-BTC-providing-guidelines-on-disclosure-of-information-on-securities-market-460833.aspx','VN','Yêu cầu công bố môi trường – xã hội tại Việt Nam']
+ ],
+ cr:['ifrskh','afi'],
+ know:{c:[['ESG','Bộ tiêu chí môi trường – xã hội – quản trị được đo, công bố, kiểm chứng; nhà đầu tư và khách hàng dùng để đánh giá rủi ro.'],['ESG khác CSR','CSR là hoạt động tự nguyện; ESG gắn với dữ liệu, chuẩn mực và quyết định đầu tư, mua hàng.'],['Bên liên quan','Khách hàng, nhà đầu tư, cơ quan nhà nước, người lao động, hộ trồng rừng, cộng đồng.'],['Trọng yếu kép','Xét cả tác động ra bên ngoài và ảnh hưởng tài chính lên doanh nghiệp; nền của mọi báo cáo ESG.'],['Quy định và tiêu chuẩn','Quy định là bắt buộc (EUDR, VNTLAS, NĐ 06); tiêu chuẩn là tự nguyện nhưng thị trường hoặc nhà đầu tư đòi hỏi (FSC, PEFC, IFC PS, GRI).']],
+  main:['Chủ đề E–S–G điển hình của doanh nghiệp gỗ: nguồn gốc gỗ, mất rừng, khí nhà kính, an toàn lao động, lao động thuê ngoài, sinh kế hộ trồng rừng, chống tham nhũng.','Ai yêu cầu gì: khách hàng EU (EUDR, dữ liệu ESG), nhà đầu tư (IFC PS, báo cáo giám sát), Nhà nước (VNTLAS, kiểm kê KNK, công bố thông tin).','Bản đồ 6 nhóm yêu cầu (xem hình) và lý do lộ trình đi theo thứ tự này.'],
+  steps:['Liệt kê các bên liên quan và yêu cầu của từng bên.','Xếp các yêu cầu vào 6 nhóm của bản đồ.','Phân biệt yêu cầu bắt buộc và tự nguyện.','Xác định khoảng trống hiện tại ở từng nhóm.','Chọn thứ tự ưu tiên học và triển khai.']},
+ cs:{t:'Bản đồ yêu cầu ESG của một doanh nghiệp gỗ',s:'Doanh nghiệp chế biến và nhập khẩu gỗ, bán sang EU, Mỹ, Nhật; có chứng chỉ FSC; có nhà đầu tư là quỹ lâm nghiệp. (Tình huống giả định.)',q:['Lập bảng: bên liên quan – yêu cầu – văn bản/tiêu chuẩn – bắt buộc hay tự nguyện.','Vẽ bản đồ 6 nhóm, đánh dấu nhóm doanh nghiệp đã đáp ứng.','Chọn 3 khoảng trống ưu tiên và giải thích vì sao.'],out:'Bảng yêu cầu + bản đồ 1 trang',hint:'Giữ bảng này làm mục lục cá nhân: mỗi học phần sau sẽ lấp một ô.'}},
+
+{id:'nen-tang-khi-hau',st:1,m:[2,2],h:15,s:'Khí hậu & KNK',t:'Khí hậu, khí nhà kính & chính sách carbon Việt Nam: kiến thức cơ bản',
+ why:'Chặng GHG và carbon rừng phía sau dùng chung một bộ khái niệm: khí nhà kính, GWP, CO₂ tương đương, Scope 1–2–3, phát thải và hấp thụ. Nắm trước ở đây để không bị ngợp khi gặp NĐ 06, EUDR hay SBTi FLAG.',
+ fig:{type:'chain',title:'Công thức nền của mọi bài toán khí nhà kính',items:[['Dữ liệu hoạt động','lít dầu, kWh, tấn gỗ'],['× Hệ số phát thải','IPCC, lưới điện Việt Nam'],['= Phát thải từng khí','CO₂, CH₄, N₂O…'],['× GWP','quy về CO₂ tương đương'],['Xếp theo Scope','1 trực tiếp, 2 điện, 3 chuỗi giá trị'],['Báo cáo','tCO₂e, cường độ phát thải']]},
+ docs:[
+  ['UNFCCC – Thỏa thuận Paris','https://unfccc.int/process-and-meetings/the-paris-agreement','Quốc tế','Nền của NDC và thị trường carbon'],
+  ['Văn bản hợp nhất NĐ 06/2022 (PDF)','https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/112-vbhn-bnnmt.signed.pdf','VN','Đọc chương kiểm kê và danh mục khái niệm'],
+  ['Luật BVMT sửa đổi 46/2026/QH16 – 8 nhóm nghĩa vụ mới','https://vneconomy.vn/luat-bao-ve-moi-truong-sua-doi-8-nhom-nghia-vu-moi-cua-doanh-nghiep.htm','VN','Hiệu lực 01/03/2027'],
+  ['Bộ NN&MT – kiểm kê KNK là yêu cầu tất yếu (QĐ 42/2026)','https://mae.gov.vn/kiem-ke-khi-nha-kinh-tro-thanh-yeu-cau-tat-yeu-voi-doanh-nghiep-23082.htm','VN','2.441 cơ sở phải kiểm kê'],
+  ['IPCC 2006 Guidelines – Tập 1 Hướng dẫn chung','https://www.ipcc-nggip.iges.or.jp/public/2006gl/','Hướng dẫn','Công thức và bậc tính (Tier)']
+ ],
+ cr:['uncc','ghgp'],
+ know:{c:[['Khí nhà kính','7 khí theo Kyoto: CO₂, CH₄, N₂O, HFCs, PFCs, SF₆, NF₃.'],['GWP & CO₂e','Hệ số quy mỗi khí về CO₂ tương đương; theo IPCC AR5: CH₄ = 28, N₂O = 265.'],['Scope 1–2–3','Phát thải trực tiếp; điện, nhiệt mua vào; các phát thải gián tiếp khác trong chuỗi giá trị.'],['Phát thải và hấp thụ','Rừng hấp thụ CO₂ khi sinh trưởng, phát thải khi bị chặt, đốt, chuyển đổi; hai chiều báo cáo riêng.'],['Net Zero & NDC','Việt Nam cam kết phát thải ròng bằng 0 vào 2050; NDC là cam kết giảm phát thải quốc gia theo giai đoạn.']],
+  main:['Chu trình carbon trong rừng và trong sản phẩm gỗ.','Công thức: dữ liệu hoạt động × hệ số phát thải × GWP.','Khung chính sách Việt Nam: Luật BVMT (sửa đổi 46/2026), NĐ 06/2022 hợp nhất, danh mục cơ sở phải kiểm kê (QĐ 42/2026), thị trường carbon trong nước.','Phân biệt kiểm kê bắt buộc theo NĐ 06 và kiểm kê tự nguyện theo yêu cầu khách hàng, SBTi.'],
+  steps:['Nhận diện nguồn phát thải của một hoạt động.','Thu dữ liệu hoạt động.','Chọn hệ số phát thải và GWP, ghi rõ nguồn.','Tính và cộng theo Scope.','Đối chiếu với nghĩa vụ pháp lý và yêu cầu khách hàng.']},
+ cs:{t:'Khởi động: 3 nguồn phát thải',s:'Một xưởng dùng 10.000 lít diesel, 500 MWh điện và nạp bổ sung 10 kg môi chất R-410A trong năm. (Số liệu giả định.)',q:['Tính phát thải từng nguồn (tCO₂e) và xếp vào Scope.','Giải thích vì sao CO₂ từ đốt mùn cưa không cộng vào Scope 1.','Xưởng này có thuộc diện phải kiểm kê theo QĐ 42/2026 không? Cần thêm thông tin gì để trả lời?'],out:'Bảng tính 1 trang',hint:'Diesel ≈ 2,68 kg CO₂/lít → ~27 t; điện 500 × 0,6187 ≈ 309 t; R-410A GWP 1.924 → ~19 t.'}},
+
+// ===== CHẶNG 1 =====
+{id:'go-hop-phap',st:1,m:[1,2],h:20,s:'Gỗ hợp pháp',t:'Pháp luật lâm nghiệp & gỗ hợp pháp Việt Nam (VNTLAS)',
+ why:'Bạn đã giỏi kỹ thuật lâm sinh; chuyên gia ESG ngành gỗ còn phải đọc được bộ hồ sơ pháp lý của một lô gỗ từ lô rừng tới container. Đây là nền móng của EUDR, FSC và mọi bảng hỏi khách hàng.',
+ fig:{type:'chain',items:[['Lô rừng trồng','Mã số rừng trồng (TT 84/2025)'],['Khai thác','Phương án, hồ sơ khai thác'],['Bảng kê lâm sản','Điện tử, mã QR (TT 65/2026)'],['Vận chuyển','Bảng kê đi kèm lô gỗ'],['Nhà máy','Sổ nhập – xuất, hệ số quy đổi'],['Xuất khẩu','Hồ sơ VNTLAS + dữ liệu cho khách']]},
+ docs:[
+  ['Văn bản hợp nhất Luật Lâm nghiệp 68/VBHN-VPQH (2026)','https://luatvietnam.vn/nong-nghiep/van-ban-hop-nhat-68-vbhn-vpqh-2026-hop-nhat-luat-lam-nghiep-430272-d5.html','VN','Luật 16/2017 đã sửa bởi Luật 146/2025/QH15 (hiệu lực 01/01/2026)'],
+  ['Thông tư 84/2025/TT-BNNMT hướng dẫn Luật Lâm nghiệp','https://leap.unep.org/en/countries/vn/national-legislation/circular-no-842025tt-bnnmt-providing-guidance-law-forestry-and','VN','Luật hóa mã số rừng trồng phục vụ truy xuất'],
+  ['Thông tư 65/2026/TT-BNNMT về quản lý lâm sản (PDF)','https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/65-bnnmt.signed.pdf','VN','Ban hành 28/11/2026, hiệu lực 15/01/2027'],
+  ['NĐ 42/2026/NĐ-CP sửa NĐ 156/2018, 58/2024, 102/2020, 01/2019','https://mae.gov.vn/mo-rong-chinh-sach-dau-tu-bao-ve-rung-dac-dung-20861.htm','VN','Có sửa đổi Hệ thống bảo đảm gỗ hợp pháp (VNTLAS)'],
+  ['NĐ 120/2024/NĐ-CP sửa NĐ 102/2020 (hồ sơ gỗ nhập khẩu)','https://luatvietnam.vn/xuat-nhap-khau/nghi-dinh-120-2024-nd-cp-cua-chinh-phu-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-102-2020-nd-cp-ngay-01-9-2020-cua-chinh-phu-quy-dinh-he-thong-bao-dam-go-hop-phap-viet-nam-367205-d1.html','VN','Bảng kê gỗ nhập khẩu Mẫu 01, hiệu lực 15/11/2024'],
+  ['Việt Nam – Hoa Kỳ duy trì cơ chế tham vấn quản lý gỗ hợp pháp','https://mae.gov.vn/viet-nam--hoa-ky-duy-tri-co-che-tham-van-quan-ly-go-hop-phap-21634.htm','VN','Tổng hợp các văn bản VNTLAS mới'],
+  ['Mã số rừng trồng giúp truy ngược nguồn gốc sản phẩm gỗ','https://nongnghiepmoitruong.vn/ma-so-rung-trong-giup-truy-nguoc-nguon-goc-san-pham-go-d846448.html','Báo chí','Ví dụ nền tảng iTwood']
+ ],
+ cr:['fao1472','afi'],
+ crNote:'Chưa có khóa quốc tế cấp chứng chỉ riêng cho VNTLAS: học qua văn bản gốc và tập huấn của Cục Lâm nghiệp & Kiểm lâm, hiệp hội gỗ. Hai khóa dưới đây giúp đặt VNTLAS vào bối cảnh chống phá rừng toàn cầu.',
+ know:{c:[['Gỗ hợp pháp','Gỗ được khai thác, nhập khẩu, vận chuyển, chế biến, mua bán phù hợp pháp luật Việt Nam và pháp luật nước khai thác (NĐ 102/2020 và sửa đổi).'],['Phân loại doanh nghiệp','VNTLAS phân doanh nghiệp theo mức tuân thủ (Nhóm I, Nhóm II); nhóm càng tốt, thủ tục xác minh khi xuất khẩu càng nhẹ.'],['Vùng địa lý & loài rủi ro','Với gỗ nhập khẩu, quốc gia khai thác và loài gỗ quyết định bộ hồ sơ chứng minh hợp pháp phải nộp.'],['Mã số rừng trồng','Mã định danh lô rừng trồng sản xuất, nối dữ liệu khai thác – vận chuyển – chế biến – thương mại.']],
+  main:['Hồ sơ lâm sản hợp pháp: hồ sơ khai thác, bảng kê lâm sản, hóa đơn, sổ theo dõi nhập – xuất.','Gỗ nhập khẩu: bảng kê gỗ nhập khẩu và tài liệu chứng minh hợp pháp theo vùng địa lý, loài (đọc bản hợp nhất để chọn đúng mẫu).','Bảng kê lâm sản điện tử và mã QR trên hệ thống quản lý, truy xuất nguồn gốc lâm sản.','Cân đối khối lượng: gỗ tròn vào, gỗ xẻ ra, phụ phẩm; hệ số quy đổi phải giải thích được.'],
+  steps:['Xác định nguồn của lô gỗ: rừng trồng trong nước hay nhập khẩu.','Đối chiếu hồ sơ khai thác, bảng kê, mã số rừng trồng với thực tế lô gỗ.','Với gỗ nhập: kiểm tra bảng kê gỗ nhập khẩu và tài liệu chứng minh theo quốc gia, loài.','Ghi sổ nhập – xuất, đối chiếu khối lượng sau xẻ với hệ số quy đổi.','Lập hồ sơ xuất khẩu, lưu trữ để phục vụ kiểm tra và yêu cầu của khách hàng.']},
+ cs:{t:'Hai lô gỗ vào một nhà máy',s:'Một nhà máy ở Biên Hòa nhận 40 m³ gỗ keo tròn từ 3 hộ trồng rừng (qua thương lái) và 1 container gỗ sồi xẻ nhập từ Mỹ. (Tình huống giả định.)',q:['Lập checklist hồ sơ cho từng lô theo văn bản hiện hành.','Chỉ ra 3 lỗ hổng thường gặp: hộ chưa có mã số rừng trồng, bảng kê thiếu thông tin vị trí, chênh lệch khối lượng sau xẻ.','Thiết kế mẫu thu thập thông tin từ thương lái (1 trang) để dùng lại ở học phần EUDR.'],out:'Checklist + sơ đồ dòng hồ sơ + mẫu thu thập',hint:'Đọc chương về hồ sơ lâm sản trong TT 65/2026 trước; với gỗ sồi Mỹ, đối chiếu yêu cầu cho gỗ nhập từ vùng địa lý tích cực trong NĐ 102/2020 đã sửa đổi.'}},
+
+{id:'fsc-fm',st:1,m:[2,4],h:25,s:'FSC-FM',t:'Quản lý rừng bền vững: FSC-FM, VFCS/PEFC & chứng chỉ nhóm hộ',
+ why:'Nguồn gỗ có chứng chỉ là đường tắt cho EUDR và khách hàng. Với nền tảng lâm sinh, bạn có lợi thế ở đánh giá HCV, kế hoạch quản lý và hỗ trợ nhóm hộ nhỏ.',
+ fig:{type:'grid',items:[['P1','Tuân thủ pháp luật'],['P2','Quyền người lao động'],['P3','Quyền người bản địa'],['P4','Quan hệ cộng đồng'],['P5','Lợi ích từ rừng'],['P6','Giá trị & tác động môi trường'],['P7','Kế hoạch quản lý'],['P8','Giám sát & đánh giá'],['P9','Giá trị bảo tồn cao (HCV)'],['P10','Thực hiện hoạt động quản lý']]},
+ docs:[
+  ['FSC Document Centre (P&C V5-3, tiêu chuẩn quốc gia VN, chuẩn nhóm hộ)','https://open.fsc.org','Tiêu chuẩn','Tìm FSC-STD-VN-01-2018 và FSC-STD-30-005 (chứng chỉ nhóm)'],
+  ['PEFC – hệ thống được công nhận và EUDR','https://pefc.org/eudr','Tiêu chuẩn','VFCS được PEFC công nhận từ 2020'],
+  ['HCV Network – hướng dẫn xác định HCV','https://www.hcvnetwork.org','Hướng dẫn','6 loại giá trị bảo tồn cao'],
+  ['IFC EHS Guidelines: Forestry (Forest Harvesting Operations)','https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines/ehs-guidelines-forestry','Nhà đầu tư','Chuẩn an toàn, môi trường cho khai thác rừng trồng']
+ ],
+ cr:['pbn','afi','fao1424'],
+ know:{c:[['FSC-FM','Chứng chỉ quản lý rừng theo 10 nguyên tắc FSC, đánh giá bởi tổ chức chứng nhận độc lập.'],['Chứng chỉ nhóm','Một tổ chức quản lý nhóm (group entity) chịu trách nhiệm hệ thống chung cho nhiều hộ, giảm chi phí cho mỗi hộ.'],['HCV 1–6','Đa dạng loài; cảnh quan; hệ sinh thái hiếm; dịch vụ hệ sinh thái; nhu cầu cộng đồng; giá trị văn hóa.'],['Mốc chuyển đổi','FSC không chứng nhận diện tích chuyển đổi từ rừng tự nhiên sau mốc thời gian quy định; đọc chính sách chuyển đổi mới nhất của FSC.']],
+  main:['10 nguyên tắc và tiêu chí FSC, chỉ số theo tiêu chuẩn quốc gia Việt Nam.','Chuẩn dành cho hộ nhỏ và chứng chỉ nhóm: cấu trúc, đánh giá nội bộ, xử lý thành viên vi phạm.','So sánh FSC và VFCS/PEFC: chi phí, thị trường chấp nhận, yêu cầu EUDR.','Thủ tục dịch vụ hệ sinh thái của FSC: tuyên bố về carbon, đa dạng sinh học, nước.'],
+  steps:['Đánh giá khoảng cách (gap) so với tiêu chuẩn quốc gia.','Lập bản đồ, khảo sát HCV, xác định vùng bảo vệ.','Xây kế hoạch quản lý và giám sát.','Với nhóm hộ: hợp đồng thành viên, nội quy, đánh giá nội bộ hằng năm.','Đánh giá chứng nhận bởi tổ chức chứng nhận, khắc phục điểm không phù hợp.','Giám sát hằng năm, tái chứng nhận sau 5 năm.']},
+ cs:{t:'Nhóm chứng chỉ 60 hộ, 450 ha keo',s:'Nhà máy muốn tăng nguồn gỗ có chứng chỉ bằng cách hỗ trợ 60 hộ (450 ha keo, chu kỳ 6–7 năm) lập nhóm chứng chỉ. (Tình huống giả định.)',q:['Thiết kế cấu trúc nhóm: ai làm group entity, vai trò, phí thành viên.','Lập kế hoạch đánh giá nội bộ năm đầu và danh mục rủi ro hay gặp ở hộ nhỏ.','So sánh phương án FSC và VFCS/PEFC theo chi phí, thời gian, khách hàng chấp nhận.','Đề xuất chương trình chuyển hóa gỗ lớn cho 30% diện tích và tác động tới HCV.'],out:'Sơ đồ tổ chức nhóm + kế hoạch 12 tháng',hint:'Đọc chuẩn hộ nhỏ của FSC cho Việt Nam và FSC-STD-30-005 trước khi thiết kế.'}},
+
+{id:'coc',st:1,m:[4,6],h:25,s:'CoC',t:'Chuỗi hành trình sản phẩm: FSC-CoC, Controlled Wood, PEFC CoC',
+ why:'Doanh nghiệp chế biến và nhập khẩu gỗ sống nhờ CoC: một lỗi khai báo tỷ lệ có thể mất chứng chỉ. Từ 2026, CoC còn phải khớp EUDR qua Regulatory Module.',
+ fig:{type:'coc'},
+ docs:[
+  ['FSC Regulatory Module – Chain of Custody (FSC-STD-40-004r V1-1)','https://open.fsc.org/handle/resource/2117','Tiêu chuẩn','Hiệu lực 17/08/2026, chuyển tiếp 12 tháng'],
+  ['FSC Document Centre (FSC-STD-40-004, 40-005, 50-001)','https://open.fsc.org','Tiêu chuẩn','CoC, Controlled Wood, nhãn hiệu'],
+  ['PEFC – EUDR Due Diligence System (PEFC ST 2002-1:2024)','https://pefc.org/eudr','Tiêu chuẩn','Mô-đun EUDR cho doanh nghiệp có CoC PEFC'],
+  ['FSC – Chain of Custody training (mô tả chương trình)','https://ca.fsc.org/chain-of-custody-certification/training','Hướng dẫn','Mục tiêu học và đối tượng']
+ ],
+ cr:['fsccoc','pefccoc','pefcfurn','soil'],
+ know:{c:[['Hệ thống chuyển giao','Lô đầu ra mang tuyên bố thấp nhất trong các đầu vào của lô.'],['Hệ thống tỷ lệ %','Tính % vật liệu được công nhận trong một kỳ; nhãn FSC Mix cần tối thiểu 70%.'],['Hệ thống tín dụng','Cộng dồn khối lượng vật liệu được công nhận vào tài khoản tín dụng, bán ra không vượt số dư.'],['Controlled Wood','Gỗ đã loại trừ 5 nguồn không chấp nhận được, kiểm soát bằng hệ thống thẩm định (DDS).']],
+  main:['Phạm vi, nhóm sản phẩm, quy trình nhận hàng và kiểm tra mã chứng chỉ.','Tách biệt vật liệu, tính tỷ lệ hoặc tài khoản tín dụng, hệ số quy đổi.','Tuyên bố trên hóa đơn, sử dụng nhãn, báo cáo khối lượng.','Regulatory Module: yêu cầu thêm để sản phẩm FSC hỗ trợ tuân thủ EUDR. Lưu ý: trộn với nguồn không rõ vị trí không đáp ứng EUDR.'],
+  steps:['Xác định nhóm sản phẩm và hệ thống kiểm soát.','Kiểm tra chứng chỉ nhà cung cấp trên cơ sở dữ liệu FSC khi nhận hàng.','Tách biệt và ghi nhận vật liệu theo loại tuyên bố.','Tính tỷ lệ % hoặc cập nhật tài khoản tín dụng mỗi kỳ.','Ghi tuyên bố đúng trên hóa đơn, kiểm soát nhãn.','Đào tạo nhân sự, đánh giá nội bộ, báo cáo khối lượng hằng năm.']},
+ cs:{t:'Tháng 3 ở xưởng xẻ',s:'Trong tháng, xưởng nhập 500 m³ gỗ tròn FSC 100%, 200 m³ FSC Mix 70% và 300 m³ FSC Controlled Wood; hệ số quy đổi gỗ tròn sang gỗ xẻ 0,5. (Số liệu giả định, xem hình minh họa.)',q:['Tính tuyên bố đầu ra theo cả 3 hệ thống kiểm soát.','Theo hệ thống %, xưởng có được dán nhãn FSC Mix không? Vì sao?','Theo hệ thống tín dụng, bán được tối đa bao nhiêu m³ gỗ xẻ FSC Mix Credit?','Khách EU hỏi: gỗ FSC Mix Credit có đủ cho EUDR không? Viết câu trả lời 5 dòng.'],out:'Bảng tính 3 hệ thống + thư trả lời khách',hint:'Tỷ lệ = (500×100% + 200×70%) / 1.000 = 64%. Tín dụng = 640 m³ gỗ tròn × 0,5 = 320 m³ gỗ xẻ. EUDR đòi truy xuất tới vị trí lô khai thác của toàn bộ đầu vào.'}},
+
+// ===== CHẶNG 2 =====
+{id:'eudr',st:2,m:[5,8],h:35,s:'EUDR',t:'EUDR chuyên sâu cho ngành gỗ',
+ why:'EUDR áp dụng từ 30/12/2026 cho doanh nghiệp lớn, vừa và doanh nghiệp nhỏ ngành gỗ. Nhà xuất khẩu Việt Nam không nộp DDS nhưng phải cung cấp đủ dữ liệu cho nhà nhập khẩu EU nộp. Slide workshop ghi mốc cũ (30/12/2025), cần cập nhật.',
+ fig:{type:'map'},
+ docs:[
+  ['Quy định (EU) 2023/1115 – EUDR (EUR-Lex)','https://eur-lex.europa.eu/eli/reg/2023/1115/oj','EU','Sửa đổi bởi 2024/3234 và 2025/2650'],
+  ['Báo cáo rà soát đơn giản hóa EUDR (04/05/2026)','https://environment.ec.europa.eu/publications/report-european-parliament-and-council-simplification-review-eudr_en','EU','Không sửa thêm văn bản luật; giữ mốc 30/12/2026'],
+  ['Trang EUDR của Ủy ban châu Âu (hướng dẫn, FAQ, hệ thống thông tin)','https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en','EU',''],
+  ['Bộ NN&MT – xây dựng bản đồ ranh giới rừng năm 2020','https://mae.gov.vn/xay-dung-ban-do-ranh-gioi-rung-nen-tang-minh-bach-du-lieu-cho-lam-san-xuat-khau-21959.htm','VN','Dữ liệu đối chứng mốc 31/12/2020'],
+  ['VCCI – Xuất khẩu gỗ sang EU trước bài kiểm tra EUDR','https://www.vcci.com.vn/en/news/xuat-khau-go-sang-eu-doanh-nghiep-viet-truoc-bai-kiem-tra-eudr','Báo chí',''],
+  ['FAO Open Foris Whisp – kiểm tra rủi ro mất rừng theo lô','https://www.fao.org/transparent-supply-chains/solutions/en','Công cụ','Miễn phí, chạy theo lô hoặc hàng loạt']
+ ],
+ cr:['fao1472','wur','afi','faofmca','tuv','sgs'],
+ know:{c:[['Không gây mất rừng','Sản phẩm từ đất không bị mất rừng sau 31/12/2020; với gỗ: khai thác không gây suy thoái rừng sau mốc này.'],['Suy thoái rừng','Thay đổi cấu trúc: rừng nguyên sinh hoặc rừng tự tái sinh chuyển thành rừng trồng hoặc đất có cây gỗ khác.'],['Hợp pháp','Tuân thủ 8 nhóm luật nước sản xuất: quyền sử dụng đất, môi trường, quy định lâm nghiệp, quyền bên thứ ba, lao động, nhân quyền, FPIC, thuế – chống tham nhũng – thương mại – hải quan.'],['Tọa độ (geolocation)','Điểm cho lô ≤ 4 ha, đa giác cho lô > 4 ha; độ chính xác 6 chữ số thập phân.'],['Thẩm định đơn giản','Việt Nam được xếp rủi ro thấp: vẫn thu thập thông tin Điều 9, không bắt buộc đánh giá và giảm thiểu rủi ro trừ khi có dấu hiệu bất thường.']],
+  main:['Vai trò: operator, trader, downstream; ai nộp DDS sau sửa đổi 2025/2650.','Thông tin Điều 9, tiêu chí rủi ro Điều 10, biện pháp giảm thiểu Điều 11, thẩm định đơn giản Điều 13.','Mã HS thuộc phạm vi (Phụ lục I): gỗ tròn, gỗ xẻ, đồ gỗ…','Không chấp nhận trộn kiểu % hoặc tín dụng với nguồn không rõ vị trí.'],
+  steps:['Lập bản đồ chuỗi cung ứng và mã HS.','Thu thập thông tin Điều 9: mô tả, khối lượng, quốc gia, tọa độ, thời gian khai thác, nhà cung cấp, bằng chứng.','Kiểm tra tọa độ với bản đồ rừng 2020 (Whisp, bản đồ ranh giới rừng VN).','Đánh giá và giảm thiểu rủi ro khi có dấu hiệu bất thường.','Bàn giao gói dữ liệu cho nhà nhập khẩu; họ nộp DDS vào hệ thống thông tin EU.','Lưu hồ sơ 5 năm, rà soát hệ thống hằng năm.']},
+ cs:{t:'Container gỗ xẻ keo đi Đức',s:'Khách hàng Đức yêu cầu dữ liệu EUDR cho 1 container gỗ keo xẻ (HS 4407) từ 25 hộ ở Đồng Nai và Bình Phước; 3 lô trên 4 ha. (Tình huống giả định.)',q:['Lập mẫu thu thập dữ liệu (Excel + GeoJSON) đủ thông tin Điều 9.','Vẽ đa giác cho 3 lô trên 4 ha, kiểm tra 6 chữ số thập phân.','Chạy thử Whisp cho 5 lô, phân loại kết quả: rủi ro thấp / cần xác minh thực địa.','Viết thư gửi khách kèm gói dữ liệu và giải thích phương pháp kiểm tra.'],out:'Gói dữ liệu mẫu + thư cho khách',hint:'Xem hình: lô C chồng lên vùng mất rừng sau 2020 → phải xác minh hoặc loại khỏi lô hàng.'}},
+
+{id:'thi-truong',st:2,m:[7,9],h:20,s:'Thị trường',t:'Các thị trường khác & thẩm định gỗ nhập khẩu',
+ why:'Doanh nghiệp vừa nhập khẩu gỗ từ nhiều quốc gia vừa bán sang Mỹ, Nhật, Hàn, Úc, Anh. Mỗi thị trường có luật gỗ hợp pháp riêng nhưng cùng một logic thẩm định theo rủi ro mà bạn vừa luyện ở học phần EUDR.',
+ fig:{type:'grid',items:[['EU','EUDR từ 30/12/2026: hợp pháp + không mất rừng + tọa độ'],['Mỹ','Lacey Act: cấm gỗ bất hợp pháp, khai báo loài và nước khai thác'],['Nhật','Clean Wood Act sửa đổi (01/04/2025): nhà nhập khẩu bắt buộc thu thập, xác nhận thông tin'],['Úc','Illegal Logging Prohibition, sửa đổi 2024: thẩm định với sản phẩm thuộc diện điều chỉnh'],['Hàn Quốc','Luật sử dụng bền vững gỗ: nộp chứng từ hợp pháp khi nhập'],['Anh','UK Timber Regulations: thẩm định tính hợp pháp'],['VN nhập','NĐ 102/2020 (sửa 120/2024, 42/2026): bảng kê gỗ nhập, vùng địa lý, loài']]},
+ docs:[
+  ['ITTO – tổng quan EUDR, Lacey Act, Úc, Clean Wood Act','https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8587&no=6&disp=inline','Quốc tế',''],
+  ['Japan Revised Clean Wood Act (Forest Policy Trade & Finance)','https://forestpolicy.org/policy-law/japan-revised-clean-wood-act','Quốc tế','Thẩm định bắt buộc với nhà nhập khẩu'],
+  ['Bộ Lâm nghiệp Nhật – Clean Wood Act sửa đổi (APEC, 2025)','https://mddb.apec.org/Documents/2025/EGILAT/EGILAT2/25_egilat2_004.pdf','Quốc tế',''],
+  ['NĐ 120/2024/NĐ-CP – hồ sơ gỗ nhập khẩu','https://luatvietnam.vn/xuat-nhap-khau/nghi-dinh-120-2024-nd-cp-cua-chinh-phu-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-102-2020-nd-cp-ngay-01-9-2020-cua-chinh-phu-quy-dinh-he-thong-bao-dam-go-hop-phap-viet-nam-367205-d1.html','VN',''],
+  ['Việt Nam – Hoa Kỳ: cơ chế tham vấn quản lý gỗ hợp pháp','https://mae.gov.vn/viet-nam--hoa-ky-duy-tri-co-che-tham-van-quan-ly-go-hop-phap-21634.htm','VN','']
+ ],
+ cr:['atingi','afi','wur'],
+ know:{c:[['Thẩm định theo rủi ro','Thu thập thông tin → đánh giá rủi ro (quốc gia, loài, nhà cung cấp, chứng chỉ, CITES) → giảm thiểu → ghi chép.'],['Rủi ro loài','Loài trong CITES, loài dễ bị khai thác trái phép hoặc nhầm tên thương mại.'],['Rủi ro quốc gia','Chỉ số quản trị, tham nhũng, mức độ thực thi pháp luật lâm nghiệp.']],
+  main:['Bảng so sánh yêu cầu 7 thị trường (xem hình).','Hồ sơ gỗ nhập theo VNTLAS: khi nào chỉ cần bảng kê, khi nào phải tự khai báo thẩm định.','Giảm thiểu: yêu cầu chứng chỉ, tài liệu bổ sung, kiểm tra độc lập, đổi nhà cung cấp.'],
+  steps:['Lập danh mục nhà cung cấp, quốc gia, loài, chứng chỉ.','Chấm điểm rủi ro cho từng tổ hợp quốc gia × loài × nhà cung cấp.','Xác định hồ sơ cần cho từng lô theo VNTLAS và theo thị trường bán ra.','Áp dụng biện pháp giảm thiểu cho nhóm rủi ro cao.','Ghi chép, rà soát định kỳ, cập nhật khi luật thay đổi.']},
+ cs:{t:'Ma trận rủi ro gỗ nhập',s:'Doanh nghiệp nhập gỗ sồi Mỹ, thông New Zealand, gỗ tròn từ một nước châu Phi và bán đồ gỗ sang Nhật. (Tình huống giả định.)',q:['Lập ma trận rủi ro quốc gia × loài × chứng chỉ cho 3 nguồn.','Xác định hồ sơ phải có theo NĐ 102/2020 đã sửa cho từng nguồn.','Liệt kê thông tin phải truyền cho khách Nhật theo Clean Wood Act sửa đổi.'],out:'Ma trận rủi ro + checklist theo thị trường',hint:'Bắt đầu từ nguồn rủi ro cao nhất; ghi rõ nguồn dữ liệu dùng để chấm điểm.'}},
+
+// ===== CHẶNG 3 =====
+{id:'ifc',st:3,m:[9,11],h:30,s:'IFC PS',t:'IFC Performance Standards: ESDD → ESAP → ESMS',
+ why:'Quỹ TAFF2 của New Forests đầu tư vào Tavico từ 06/2025; các khoản đầu tư của quỹ được quản lý theo IFC Performance Standards, FSC và PEFC. Slide workshop đã chốt lộ trình: ESDD → ESAP → ESMS → gắn vào AOP.',
+ fig:{type:'cycle',items:[['ESDD','Hiện trạng, rủi ro, GAP với IFC PS'],['ESAP','Hành động, nguồn lực, thời hạn'],['Triển khai','Thực hiện và lưu bằng chứng'],['ESMS','Chính sách, quy trình, năng lực'],['Giám sát','Báo cáo nhà đầu tư, cải tiến']]},
+ docs:[
+  ['IFC Performance Standards & Guidance Notes','https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards','Nhà đầu tư','PS1–PS8 (2012)'],
+  ['IFC EHS Guidelines – ngành lâm nghiệp (4 hướng dẫn)','https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines/ehs-guidelines-forestry','Nhà đầu tư','Khai thác rừng, xẻ & sản phẩm gỗ, ván, giấy'],
+  ['IFC EHS Guidelines – Sawmilling & Manufactured Wood Products (PDF)','https://www.ifc.org/content/dam/ifc/doc/2000/2007-sawmilling-wood-products-ehs-guidelines-en.pdf','Nhà đầu tư','Bụi gỗ, lò hơi, hóa chất bảo quản'],
+  ['New Forests: TAFF2 đầu tư vào Tavico (04/06/2025, PDF)','https://newforests.com/wp-content/uploads/2025/06/Media-Release-New-Forests-makes-first-investment-in-Vietnam.pdf','Nhà đầu tư',''],
+  ['TAFF2 – công bố bền vững theo SFDR (PDF)','https://newforests.com/wp-content/uploads/2023/11/TAFF2-FCS-AFIP-Fund-Disclosures.pdf','Nhà đầu tư','Hệ thống quản lý môi trường – xã hội của New Forests'],
+  ['ADB – đầu tư vào TAFF2 (tài liệu dự án)','https://www.adb.org/sites/default/files/project-documents/55282/55282-001-rrp-en.pdf','Nhà đầu tư','Yêu cầu E&S của nhà đầu tư phát triển']
+ ],
+ cr:['ifcps1','ifcrisk','ifcesms','mesp'],
+ know:{c:[['PS1–PS8','Quản lý rủi ro E&S; lao động; tài nguyên & ô nhiễm; sức khỏe – an toàn cộng đồng; thu hồi đất & tái định cư; đa dạng sinh học; người bản địa; di sản văn hóa.'],['ESMS (9 yếu tố)','Chính sách; nhận diện rủi ro; chương trình quản lý; năng lực tổ chức; ứng phó khẩn cấp; tham vấn các bên; truyền thông & cơ chế khiếu nại; báo cáo cho cộng đồng; giám sát & rà soát.'],['ESDD','Thẩm định E&S: hồ sơ + thực địa, so với IFC PS, EHS Guidelines và luật Việt Nam.'],['ESAP','Kế hoạch hành động có trách nhiệm, hạn, ngân sách, bằng chứng hoàn thành.'],['Thứ tự giảm thiểu','Tránh → giảm → khôi phục → bù đắp.']],
+  main:['Phân loại rủi ro dự án và phạm vi áp dụng từng PS.','EHS Guidelines cho xưởng xẻ: bụi gỗ, tiếng ồn, máy cưa, lò hơi, sấy, hóa chất bảo quản, PCCC.','Viết ESAP đo được: hành động – chủ trì – hạn – chi phí – bằng chứng.','Báo cáo giám sát hằng năm cho nhà đầu tư.'],
+  steps:['Sàng lọc và phân loại rủi ro.','ESDD: rà soát hồ sơ, khảo sát thực địa, phỏng vấn.','Lập bảng GAP theo từng PS và EHS Guidelines.','Xây ESAP, ưu tiên theo mức rủi ro.','Thiết lập ESMS và tích hợp vào vận hành.','Triển khai, lưu bằng chứng, báo cáo giám sát.']},
+ cs:{t:'GAP PS1–PS4 cho xưởng xẻ & sấy',s:'Xưởng có máy cưa CD, lò hơi đốt mùn cưa, lò sấy, bể ngâm hóa chất bảo quản, đội bốc xếp thuê ngoài. (Tình huống giả định.)',q:['Lập bảng GAP: yêu cầu PS/EHS – hiện trạng – rủi ro – mức độ.','Viết ESAP 10 hành động ưu tiên, mỗi hành động có bằng chứng hoàn thành.','Chọn 5 chỉ số giám sát để báo cáo nhà đầu tư mỗi quý.'],out:'Bảng GAP + ESAP',hint:'Lấy chỉ số ngưỡng (bụi, ồn) trong EHS Guidelines ngành xẻ và General EHS Guidelines.'}},
+
+{id:'xa-hoi',st:3,m:[10,13],h:25,s:'Xã hội',t:'Lao động, an toàn & cộng đồng trong chuỗi gỗ',
+ why:'Rủi ro xã hội nằm ở cả chuỗi: vùng trồng, đội khai thác, vận chuyển, nhà máy, lao động thuê ngoài. Slide workshop nêu: rủi ro ở bất kỳ mắt xích nào đều ảnh hưởng khách hàng, doanh thu và danh tiếng.',
+ fig:{type:'chain',items:[['Vùng trồng','Đất đai, FPIC, lao động trẻ em'],['Đội khai thác','Tai nạn cưa máy, không hợp đồng'],['Vận chuyển','Quá tải, tai nạn giao thông'],['Nhà máy','Bụi gỗ, tiếng ồn, làm thêm giờ'],['Lao động thuê ngoài','Lương, bảo hiểm xã hội'],['Khách hàng','Đánh giá BSCI, IWAY']]},
+ docs:[
+  ['IFC Performance Standards (PS2 lao động, PS4 cộng đồng, PS5 đất đai, PS7 người bản địa)','https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards','Nhà đầu tư',''],
+  ['Cơ sở dữ liệu văn bản pháp luật (Bộ luật Lao động 2019, Luật ATVSLĐ)','https://vbpl.vn','VN','Làm thêm ≤ 40 giờ/tháng; tối đa 300 giờ/năm với chế biến nông lâm sản'],
+  ['amfori BSCI','https://www.amfori.org','Tiêu chuẩn','13 lĩnh vực đánh giá, xếp hạng A–E'],
+  ['ILO – công ước và chỉ số lao động cưỡng bức','https://www.ilo.org','Quốc tế','11 chỉ số lao động cưỡng bức']
+ ],
+ cr:['atingi','afi','ifcrisk'],
+ know:{c:[['Thẩm định nhân quyền (HRDD)','Nhận diện, ngăn ngừa, giảm thiểu, giải trình về tác động nhân quyền trong chuỗi.'],['Cơ chế khiếu nại hiệu quả','8 tiêu chí theo Nguyên tắc 31 của UNGP: chính danh, dễ tiếp cận, dự đoán được, công bằng, minh bạch, phù hợp quyền, học hỏi liên tục, dựa trên đối thoại.'],['FPIC','Đồng thuận tự nguyện, trước, được thông tin đầy đủ của cộng đồng bị ảnh hưởng.'],['Bụi gỗ','Được IARC xếp vào nhóm chất gây ung thư nhóm 1: cần hút bụi, đo môi trường lao động, khám sức khỏe định kỳ.']],
+  main:['Lương tối thiểu vùng (NĐ 293/2025: vùng I 5.310.000 đ từ 01/01/2026; tăng tiếp từ 01/01/2027 theo NĐ 399/2026).','Giờ làm, làm thêm, nghỉ ngơi; hợp đồng và bảo hiểm cho lao động thuê ngoài, nhà thầu khai thác.','An toàn trong khai thác (cưa máy, vận xuất) và chế biến (máy cưa, lò hơi, bụi, ồn).','Sinh kế hộ trồng rừng và quan hệ cộng đồng.'],
+  steps:['Lập bản đồ lao động trực tiếp, thuê ngoài, nhà thầu.','Đánh giá rủi ro xã hội theo từng mắt xích.','Kiểm tra hồ sơ: hợp đồng, bảng lương, chấm công, bảo hiểm, tuổi lao động.','Thiết lập cơ chế khiếu nại cho công nhân và cộng đồng.','Kế hoạch hành động, đào tạo, giám sát nhà thầu.']},
+ cs:{t:'Cơ chế khiếu nại 2 kênh',s:'Nhà máy có 400 công nhân, 60 lao động bốc xếp thuê ngoài và 5 đội khai thác thuê theo mùa vụ ở vùng nguyên liệu. (Tình huống giả định.)',q:['Thiết kế cơ chế khiếu nại cho công nhân và cho cộng đồng quanh vùng khai thác.','Lập checklist 20 câu đánh giá một đội khai thác thuê ngoài.','Đề xuất 5 KPI xã hội báo cáo hằng quý.'],out:'Quy trình khiếu nại + checklist nhà thầu',hint:'Đối chiếu từng bước với 8 tiêu chí UNGP 31; checklist nên có bảo hộ cưa máy, tuổi, hợp đồng, bảo hiểm, sơ cứu.'}},
+
+{id:'dsh',st:3,m:[12,14],h:20,s:'Đa dạng SH',t:'Đa dạng sinh học, HCV & cam kết không chuyển đổi rừng',
+ why:'IFC PS6, FSC P9, EUDR và TNFD cùng hỏi một câu: chuỗi gỗ có làm mất hệ sinh thái tự nhiên không? Kỹ năng bản đồ của kỹ sư lâm sinh là lợi thế lớn ở phần này.',
+ fig:{type:'steps',items:[['Locate','Định vị: vùng nguyên liệu giao với khu vực nhạy cảm nào'],['Evaluate','Đánh giá phụ thuộc và tác động'],['Assess','Đánh giá rủi ro và cơ hội'],['Prepare','Chuẩn bị ứng phó và báo cáo']]},
+ docs:[
+  ['IFC PS6 – Bảo tồn đa dạng sinh học','https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards','Nhà đầu tư','Môi trường sống tự nhiên và cực kỳ quan trọng'],
+  ['Accountability Framework – định nghĩa không phá rừng, không chuyển đổi','https://accountability-framework.org','Hướng dẫn',''],
+  ['TNFD – khung LEAP','https://tnfd.global','Hướng dẫn',''],
+  ['HCV Network','https://www.hcvnetwork.org','Hướng dẫn',''],
+  ['Global Forest Watch','https://www.globalforestwatch.org','Công cụ','Bản đồ mất rừng, cảnh báo'],
+  ['IBAT – sàng lọc đa dạng sinh học','https://www.ibat-alliance.org','Công cụ','KBA, khu bảo tồn, loài']
+ ],
+ cr:['fao1424','afi','fao1472'],
+ know:{c:[['Môi trường sống cực kỳ quan trọng','Khái niệm của IFC PS6: nơi có giá trị đa dạng sinh học rất cao, yêu cầu bảo vệ nghiêm ngặt.'],['Không chuyển đổi','Không biến hệ sinh thái tự nhiên thành đất trồng/đất khác sau mốc cam kết.'],['LEAP','Cách tiếp cận 4 bước của TNFD để đánh giá vấn đề liên quan thiên nhiên.']],
+  main:['Sàng lọc không gian: KBA, khu bảo tồn, rừng tự nhiên 2020, hành lang ven suối.','Khảo sát HCV thực địa và quản lý vùng đệm.','Chỉ số giám sát đa dạng sinh học trong rừng trồng.'],
+  steps:['Chồng lớp vùng nguyên liệu với dữ liệu đa dạng sinh học.','Khảo sát thực địa các điểm nghi vấn.','Xác định HCV hoặc môi trường sống cực kỳ quan trọng.','Biện pháp theo thứ tự giảm thiểu.','Giám sát và báo cáo.']},
+ cs:{t:'Sàng lọc 2.000 ha vùng nguyên liệu',s:'Nhà cung cấp có 2.000 ha keo xen kẽ rừng tự nhiên nghèo và suối. (Tình huống giả định.)',q:['Chồng lớp với KBA, khu bảo tồn, rừng 2020 trên GFW.','Khoanh vùng cần bảo vệ và vùng đệm ven suối.','Đề xuất 5 chỉ số giám sát và tần suất.'],out:'Bản đồ sàng lọc + kế hoạch giám sát',hint:'Lưu ảnh chụp bản đồ và nguồn dữ liệu làm bằng chứng cho EUDR và FSC.'}},
+
+{id:'bao-cao',st:3,m:[14,18],h:30,s:'Báo cáo ESG',t:'Trọng yếu kép, KPI & báo cáo ESG cho doanh nghiệp gỗ',
+ why:'Khách hàng EU sẽ hỏi dữ liệu ESG để làm báo cáo của họ; nhà đầu tư cần KPI. Slide workshop đặt bước tiếp theo: ma trận trọng yếu → KPI ESG gắn vào kế hoạch kinh doanh năm (AOP).',
+ fig:{type:'matrix'},
+ docs:[
+  ['GRI Standards','https://www.globalreporting.org/standards/','Tiêu chuẩn','GRI 1–3, 304, 305, 308, 403, 414'],
+  ['SASB Standards (Forestry Management; Building Products & Furnishings)','https://sasb.ifrs.org/standards/','Tiêu chuẩn','Chỉ tiêu theo ngành'],
+  ['IFRS S1/S2 (ISSB)','https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/','Tiêu chuẩn',''],
+  ['EFRAG – ESRS và chuẩn tự nguyện cho DN vừa và nhỏ (VSME)','https://www.efrag.org','EU','Khách EU thường gửi bảng hỏi theo VSME'],
+  ['Thông tư 96/2020/TT-BTC (công bố thông tin)','https://thuvienphapluat.vn/van-ban/Chung-khoan/Circular-96-2020-TT-BTC-providing-guidelines-on-disclosure-of-information-on-securities-market-460833.aspx','VN','Dự thảo thay thế đang hoàn thiện']
+ ],
+ cr:['ifrskh','ifrswb','gri','afi'],
+ know:{c:[['Trọng yếu kép','Xét cả tác động của doanh nghiệp ra bên ngoài và ảnh hưởng tài chính của vấn đề bền vững lên doanh nghiệp.'],['KPI ESG','Chỉ số có chủ trì, đường cơ sở, mục tiêu, tần suất, nguồn dữ liệu.'],['Tẩy xanh','Tuyên bố vượt bằng chứng (ví dụ "trung hòa carbon", dùng nhãn FSC sai phạm vi).']],
+  main:['Danh sách chủ đề E–S–G của ngành gỗ (theo slide workshop).','Chấm điểm và vẽ ma trận trọng yếu, tham vấn các bên liên quan.','Thiết kế KPI, hệ thống dữ liệu, dashboard.','Báo cáo theo GRI, trả lời bảng hỏi khách hàng (VSME, CDP Forests).'],
+  steps:['Lập bản đồ các bên liên quan.','Lập danh sách dài các chủ đề.','Chấm điểm tác động và tài chính.','Vẽ ma trận, chốt chủ đề trọng yếu.','Đặt KPI, chủ trì, mục tiêu; gắn vào AOP.','Thu dữ liệu, báo cáo, đảm bảo độc lập.']},
+ cs:{t:'Ma trận trọng yếu & 8 KPI',s:'Ban lãnh đạo cần bộ KPI ESG gắn vào kế hoạch kinh doanh năm tới. (Tình huống giả định.)',q:['Chấm điểm 12–15 chủ đề, vẽ ma trận (xem hình mẫu).','Chọn 8 KPI ESG, giao chủ trì cho từng phòng ban.','Trả lời thử 10 câu của bảng hỏi VSME từ một khách EU.'],out:'Ma trận + bảng KPI + bảng trả lời',hint:'KPI tốt có định nghĩa, công thức, nguồn dữ liệu, tần suất và người chịu trách nhiệm.'}},
+
+// ===== CHẶNG 4 =====
+{id:'ghg-go',st:4,m:[15,18],h:35,s:'KNK nhà máy',t:'Kiểm kê KNK cho doanh nghiệp chế biến gỗ',
+ why:'Nhà máy gỗ có đặc thù riêng: đốt mùn cưa (CO₂ sinh học), gỗ nguyên liệu mua vào (Scope 3 và phát thải từ đất), vận tải biển. Hiểu đúng phần sinh học là điểm khác biệt của chuyên gia lâm nghiệp.',
+ fig:{type:'scopes'},
+ docs:[
+  ['GHG Protocol – Corporate, Scope 2, Scope 3','https://ghgprotocol.org/corporate-standard','Tiêu chuẩn',''],
+  ['ISO 14064-1:2018','https://www.iso.org/standard/66453.html','Tiêu chuẩn',''],
+  ['Văn bản hợp nhất NĐ 06/2022 (PDF)','https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/112-vbhn-bnnmt.signed.pdf','VN','Kiểm kê, MRV, hạn ngạch'],
+  ['Luật BVMT sửa đổi 46/2026/QH16 – 8 nhóm nghĩa vụ mới','https://vneconomy.vn/luat-bao-ve-moi-truong-sua-doi-8-nhom-nghia-vu-moi-cua-doanh-nghiep.htm','VN','Hiệu lực 01/03/2027; báo cáo kiểm kê 2 năm/lần'],
+  ['Bộ NN&MT – kiểm kê KNK là yêu cầu tất yếu (QĐ 42/2026, 2.441 cơ sở)','https://mae.gov.vn/kiem-ke-khi-nha-kinh-tro-thanh-yeu-cau-tat-yeu-voi-doanh-nghiep-23082.htm','VN',''],
+  ['IPCC 2006 Guidelines (Tập 2 Năng lượng: hệ số gỗ, chất thải gỗ)','https://www.ipcc-nggip.iges.or.jp/public/2006gl/','Hướng dẫn','']
+ ],
+ cr:['uncc','ghgp','iso14064'],
+ know:{c:[['CO₂ sinh học','CO₂ từ đốt sinh khối (mùn cưa, củi) báo cáo riêng, ngoài Scope 1; CH₄ và N₂O từ đốt sinh khối vẫn tính vào Scope 1.'],['Scope 3 hạng mục 1','Gỗ nguyên liệu mua vào; từ 2027 chuẩn LSR yêu cầu xét cả phát thải liên quan đến đất.'],['Cường độ phát thải','tCO₂e trên m³ gỗ xẻ hoặc trên sản phẩm: chỉ số khách hàng hay hỏi.']],
+  main:['Ranh giới tổ chức và nguồn phát thải đặc thù nhà máy gỗ.','Hệ số: lưới điện 2024 = 0,6187 tCO₂/MWh; hệ số IPCC cho gỗ và chất thải gỗ; GWP AR5.','Kiểm tra nhà máy có thuộc danh mục phải kiểm kê theo QĐ 42/2026 không.','Báo cáo: Scope 1, 2, 3, mục ghi nhớ CO₂ sinh học, cường độ.'],
+  steps:['Xác định ranh giới và danh mục nguồn.','Thu thập số liệu hoạt động 12 tháng.','Chọn hệ số phát thải, ghi nguồn.','Tính toán, tách CO₂ sinh học.','Kiểm soát chất lượng, ước tính độ không chắc chắn.','Báo cáo và đặt mục tiêu giảm.']},
+ cs:{t:'Kiểm kê một nhà máy xẻ – sấy',s:'Số liệu năm (giả định): điện 3.200 MWh; lò hơi đốt 6.000 tấn mùn cưa; xe nâng 45.000 lít diesel; nạp bổ sung 40 kg môi chất R-410A; gỗ tròn nhập 30.000 m³ qua đường biển.',q:['Tính Scope 2 theo location-based.','Tính Scope 1: diesel, môi chất lạnh, CH₄ + N₂O từ lò hơi.','Tính mục ghi nhớ CO₂ sinh học.','Sàng lọc Scope 3 và tính cường độ tCO₂e/m³ gỗ xẻ (giả định 13.500 m³ thành phẩm).'],out:'Bảng tính kiểm kê + 1 trang kết quả',hint:'Scope 2 ≈ 3.200 × 0,6187 = 1.980 tCO₂e. Diesel ≈ 2,68 kg CO₂/lít → ~121 t. R-410A GWP 1.924 → ~77 t. Lò hơi: 6.000 t × 15,6 GJ/t = 93,6 TJ; CH₄ 30 kg/TJ, N₂O 4 kg/TJ → ~178 tCO₂e; CO₂ sinh học 112 t/TJ → ~10.480 t (ghi nhớ).'}},
+
+{id:'carbon-rung',st:4,m:[18,22],h:35,s:'Carbon rừng',t:'Carbon rừng: đo tính, SBTi FLAG & chuẩn khu vực đất đai',
+ why:'Đây là chỗ kiến thức lâm sinh của bạn chuyển thành giá trị ESG: điều tra ô mẫu, phương trình sinh trưởng, trữ lượng carbon. SBTi FLAG và chuẩn LSR của GHG Protocol đang đặt luật chơi mới cho ngành lâm sản.',
+ fig:{type:'pools'},
+ docs:[
+  ['GHG Protocol – Land Sector and Removals Standard','https://ghgprotocol.org/land-sector-and-removals-standard','Tiêu chuẩn','Công bố 30/01/2026, hiệu lực 01/01/2027'],
+  ['SBTi – Forest, Land and Agriculture (FLAG)','https://sciencebasedtargets.org/sectors/forest-land-and-agriculture','Tiêu chuẩn','Hướng dẫn FLAG V1.2 (03/2026)'],
+  ['SBTi FLAG Guidance in Brief (PDF)','https://files.sciencebasedtargets.org/production/files/SBTi-FLAG-Guidance-in-Brief.pdf','Hướng dẫn','Đọc trước bản đầy đủ'],
+  ['SBTi – Doanh nghiệp cần biết gì về FLAG V1.2 và LSR','https://sciencebasedtargets.org/blog/what-companies-need-to-know-sbti-updates-the-forest-land-and-agriculture-target-setting-guidance-and-the-ghg-protocols-land-sector-removals-standard','Phân tích',''],
+  ['IPCC 2006 – Tập 4 AFOLU & bản tinh chỉnh 2019','https://www.ipcc-nggip.iges.or.jp/public/2019rf/','Hướng dẫn','Hệ số mặc định, phương pháp thay đổi trữ lượng']
+ ],
+ cr:['fao650','faofmca','redd','faosepal'],
+ know:{c:[['5 bể carbon','Sinh khối trên mặt đất, dưới mặt đất, gỗ chết, thảm mục, carbon hữu cơ trong đất; thêm sản phẩm gỗ khai thác (HWP).'],['Quy đổi','Carbon ≈ sinh khối khô × 0,47; CO₂ = C × 44/12.'],['FLAG','Ngành lâm sản (lâm nghiệp, gỗ, bột giấy, cao su) thuộc nhóm FLAG được chỉ định; doanh nghiệp có phát thải FLAG ≥ 20% cũng phải đặt mục tiêu FLAG riêng.'],['LSR','Chuẩn kế toán phát thải và hấp thụ từ đất; hấp thụ chỉ được báo cáo khi đạt điều kiện giám sát, truy xuất, xử lý đảo chiều.']],
+  main:['Phương pháp chênh lệch trữ lượng và phương pháp tăng – giảm.','Phương trình sinh trưởng (allometric), tỷ lệ rễ/thân, độ không chắc chắn.','Cam kết không phá rừng và mục tiêu FLAG.','Tách hấp thụ khỏi phát thải: không trừ hấp thụ vào Scope 1.'],
+  steps:['Phân tầng diện tích theo loài, tuổi, lập địa.','Thiết kế và đo ô mẫu.','Tính sinh khối bằng phương trình phù hợp.','Quy đổi carbon, CO₂ cho từng bể.','Tính thay đổi trữ lượng theo thời gian.','Ước tính độ không chắc chắn, báo cáo theo LSR/FLAG.']},
+ cs:{t:'100 ha keo: gỗ nhỏ hay gỗ lớn?',s:'So sánh 100 ha keo lai chu kỳ 7 năm và chu kỳ gỗ lớn 12 năm (dữ liệu ô mẫu giả định: D, H, mật độ).',q:['Ước tính trữ lượng carbon bình quân theo thời gian cho 2 phương án.','So sánh với phát thải nhà máy ở bài Kiểm kê KNK.','Giải thích vì sao không được trừ hấp thụ vào Scope 1, và cách báo cáo đúng theo LSR.'],out:'Bảng tính + 1 trang phân tích',hint:'Dùng trữ lượng bình quân dài hạn (long-term average) thay vì đỉnh trữ lượng để so sánh hai chu kỳ.'}},
+
+{id:'tin-chi',st:4,m:[22,26],h:30,s:'Tín chỉ rừng',t:'Tín chỉ carbon rừng & thị trường carbon',
+ why:'NĐ 180/2026 lần đầu tạo khung đầy đủ cho thị trường carbon rừng; New Forests cũng định hướng TAFF2 tạo tín chỉ song song gỗ thương phẩm. Cơ hội cho vùng nguyên liệu của doanh nghiệp gỗ.',
+ fig:{type:'cycle',items:[['Tiền khả thi','Quyền carbon, đất đai, bổ sung'],['PDD','Tài liệu thiết kế dự án'],['Thẩm định','Bên thứ ba độc lập (VVB)'],['Đăng ký','Hệ thống đăng ký quốc gia, tiêu chuẩn'],['Giám sát','Đo đạc định kỳ'],['Thẩm tra','Xác minh kết quả'],['Cấp tín chỉ','Phát hành'],['Giao dịch','Sàn/hợp đồng, chia sẻ lợi ích']]},
+ docs:[
+  ['NĐ 180/2026/NĐ-CP: tín chỉ carbon rừng chỉ giao dịch qua sàn hoặc hợp đồng, xuất khẩu tối đa 50%','https://thoibaotaichinhvietnam.vn/tin-chi-carbon-rung-chi-duoc-giao-dich-qua-san-hoac-hop-dong-xuat-khau-toi-da-50-197867.html','VN','Dịch vụ hấp thụ và lưu giữ carbon của rừng, hiệu lực 07/2026'],
+  ['Bộ NN&MT – doanh nghiệp được mua tín chỉ carbon rừng','https://mae.gov.vn/tu-thang-72026-doanh-nghiep-duoc-mua-tin-chi-carbon-rung-21896.htm','VN',''],
+  ['NĐ 396/2026 (dự án carbon rừng, tài khoản đăng ký) – PDF','https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/396_2026_nd-cp_26102026_3-signed.signed.pdf','VN','Hiệu lực 12/12/2026'],
+  ['Thông tư 11/2026/TT-BNNMT – Hệ thống đăng ký quốc gia','https://luatvietnam.vn/tin-van-ban-moi/van-ban-quan-trong-ve-bao-ve-moi-truong-co-hieu-luc-hom-nay-30-3-2026-186-107986-article.html','VN','Hiệu lực 30/03/2026'],
+  ['Verra – Verified Carbon Standard','https://verra.org/programs/verified-carbon-standard/','Tiêu chuẩn','Phương pháp ARR'],
+  ['ICVCM – Core Carbon Principles','https://icvcm.org','Tiêu chuẩn','Tiêu chí chất lượng tín chỉ'],
+  ['Convergence – case study TAFF2 (tài chính hỗn hợp)','https://convergence.finance/resource/tropical-asia-forest-fund-2-taff2-case-study/view','Nhà đầu tư','']
+ ],
+ cr:['redd','faofmca','fao650'],
+ know:{c:[['Tính bổ sung','Kết quả giảm phát thải/hấp thụ không xảy ra nếu không có dự án.'],['Rò rỉ','Phát thải dịch chuyển ra ngoài ranh giới dự án.'],['Tính lâu dài & quỹ đệm','Rủi ro đảo chiều (cháy, khai thác) được bảo hiểm bằng một phần tín chỉ để dành.'],['Điều chỉnh tương ứng','Tránh tính trùng khi chuyển giao quốc tế theo Điều 6 (NĐ 112/2026).'],['Quyền carbon rừng','NĐ 180/2026 phân định quyền sở hữu kết quả giảm phát thải và tín chỉ carbon rừng.']],
+  main:['Loại dự án: trồng rừng (ARR), quản lý rừng cải thiện, REDD+.','Khung Việt Nam: NĐ 180/2026, NĐ 06 hợp nhất (sửa bởi 396/2026), NĐ 112/2026, sàn giao dịch carbon.','Tiêu chuẩn quốc tế: Verra, Gold Standard; chất lượng theo ICVCM.','Chia sẻ lợi ích với hộ trồng rừng.'],
+  steps:['Sàng lọc tiền khả thi: quyền carbon, đất đai, tính bổ sung, quy mô.','Chọn tiêu chuẩn và phương pháp luận.','Viết PDD, tham vấn các bên.','Thẩm định, đăng ký.','Giám sát, thẩm tra, cấp tín chỉ.','Giao dịch và chia sẻ lợi ích.']},
+ cs:{t:'Tiền khả thi dự án chuyển hóa gỗ lớn 1.000 ha',s:'Các hộ cung cấp gỗ muốn chuyển 1.000 ha keo gỗ nhỏ sang gỗ lớn và hỏi về tín chỉ carbon. (Tình huống giả định.)',q:['Lập luận tính bổ sung (rào cản tài chính, thực tiễn phổ biến).','Ước tính hấp thụ tăng thêm/năm và số tín chỉ sau quỹ đệm.','Liệt kê rủi ro: quyền đất, cháy, đảo chiều, tính trùng.','So sánh bán trong nước theo NĐ 180/2026 và chuyển giao quốc tế theo NĐ 112/2026.'],out:'Báo cáo tiền khả thi 3 trang',hint:'Dùng kết quả bài Carbon rừng làm đường cơ sở; ghi rõ mọi giả định.'}},
+
+{id:'cfp',st:4,m:[24,28],h:30,s:'CFP gỗ',t:'Dấu chân carbon sản phẩm gỗ & LCA',
+ why:'Khách hàng đồ gỗ và vật liệu xây dựng ngày càng hỏi số liệu theo sản phẩm. Gỗ có lợi thế lưu giữ carbon sinh học nếu tính và trình bày đúng chuẩn.',
+ fig:{type:'bars'},
+ docs:[
+  ['ISO 14067:2018 – dấu chân carbon sản phẩm','https://www.iso.org/standard/71206.html','Tiêu chuẩn',''],
+  ['GHG Protocol Product Standard','https://ghgprotocol.org/product-standard','Tiêu chuẩn',''],
+  ['EN 16449 – carbon sinh học trong gỗ (tra cứu ISO/CEN)','https://www.iso.org/search.html?q=16449','Tiêu chuẩn','Công thức quy đổi CO₂ lưu giữ'],
+  ['openLCA – phần mềm LCA miễn phí','https://www.openlca.org','Công cụ','']
+ ],
+ cr:['ghgp','iso14064'],
+ know:{c:[['Đơn vị chức năng','Ví dụ: 1 m³ gỗ keo xẻ sấy, độ ẩm 12%, tại cổng nhà máy.'],['Phân bổ','Chia phát thải giữa gỗ xẻ và phụ phẩm (mùn cưa, bìa bắp) theo khối lượng hoặc giá trị.'],['Carbon sinh học lưu giữ','CO₂ = 44/12 × 0,5 × ρ × V ÷ (1 + ω/100); báo cáo riêng, không trừ vào kết quả hóa thạch.']],
+  main:['Phạm vi từ nôi đến cổng / đến mộ; dữ liệu sơ cấp và thứ cấp.','Điểm nóng phát thải: sấy, vận chuyển, điện.','EPD và quy tắc nhóm sản phẩm (PCR).'],
+  steps:['Xác định mục tiêu, phạm vi, đơn vị chức năng.','Thu dữ liệu: khai thác, vận chuyển, xẻ, sấy, đóng gói.','Chọn cơ sở dữ liệu, mô hình hóa.','Tính GWP, tách carbon sinh học.','Diễn giải, tìm điểm nóng, đề xuất giảm.','Báo cáo, cân nhắc thẩm tra hoặc EPD.']},
+ cs:{t:'CFP 1 m³ gỗ keo xẻ sấy',s:'Dữ liệu giả định: khai thác diesel, vận chuyển 120 km, xẻ 35 kWh/m³, sấy bằng lò hơi mùn cưa và 60 kWh/m³ điện, hệ số quy đổi 0,45; khối lượng riêng ~550 kg/m³ ở độ ẩm 12%.',q:['Tính CFP từ nôi đến cổng (kg CO₂e/m³).','Tính carbon sinh học lưu giữ theo EN 16449.','Chỉ ra 2 điểm nóng và 2 biện pháp giảm.'],out:'Bảng tính + biểu đồ đóng góp',hint:'Carbon lưu giữ ≈ 3,667 × 0,5 × 550 ÷ 1,12 ≈ 900 kg CO₂/m³ (báo cáo riêng).'}},
+
+// ===== CHẶNG 5 =====
+{id:'danh-gia',st:5,m:[26,30],h:40,s:'Đánh giá',t:'Đánh giá & thẩm định: auditor FSC/PEFC, ISO 14064-3',
+ why:'Bước từ người chuẩn bị hồ sơ sang người đánh giá hồ sơ là bước tăng giá trị nghề nghiệp lớn nhất, và giúp bạn dẫn dắt đánh giá nội bộ CoC + EUDR.',
+ fig:{type:'cycle',items:[['Kế hoạch','Phạm vi, rủi ro, lấy mẫu'],['Khai mạc','Xác nhận phạm vi'],['Bằng chứng','Phỏng vấn, hồ sơ, hiện trường'],['Phát hiện','Không phù hợp, quan sát'],['Kết thúc','Thống nhất phát hiện'],['Khắc phục','Hành động, xác minh']]},
+ docs:[
+  ['ISO 14064-3:2019 – thẩm định, thẩm tra KNK','https://www.iso.org/standard/66455.html','Tiêu chuẩn',''],
+  ['ISO 19011 – hướng dẫn đánh giá (tra cứu)','https://www.iso.org/search.html?q=19011','Tiêu chuẩn',''],
+  ['FSC Document Centre (FSC-STD-20-011 đánh giá CoC)','https://open.fsc.org','Tiêu chuẩn',''],
+  ['PEFC – EUDR và chuẩn CoC','https://pefc.org/eudr','Tiêu chuẩn','']
+ ],
+ cr:['pbn','soil','pefccoc','iso14064'],
+ know:{c:[['Không phù hợp lớn / nhỏ','Lỗi hệ thống hoặc ảnh hưởng tính toàn vẹn của tuyên bố là lớn; lỗi đơn lẻ là nhỏ.'],['Lấy mẫu theo rủi ro','Tập trung vào nhà cung cấp, lô hàng, thời điểm có rủi ro cao.'],['Truy ngược','Từ hóa đơn bán lần ngược về đầu vào, tới tọa độ lô khai thác.']],
+  main:['Nguyên tắc đánh giá, hành vi của đánh giá viên.','Kỹ thuật phỏng vấn, lấy mẫu, truy vết lô hàng.','Viết phát hiện: yêu cầu – bằng chứng – kết luận.'],
+  steps:['Lập kế hoạch và danh mục kiểm tra.','Họp khai mạc.','Thu thập bằng chứng, lấy mẫu, truy ngược.','Xác định phát hiện.','Họp kết thúc.','Theo dõi khắc phục.']},
+ cs:{t:'Đánh giá nội bộ CoC + EUDR',s:'Bạn dẫn đoàn đánh giá nội bộ trước kỳ đánh giá giám sát FSC và trước khi khách EU kiểm tra dữ liệu EUDR. (Tình huống giả định.)',q:['Lập kế hoạch đánh giá 1 ngày.','Lấy mẫu 10 hóa đơn mua/bán, truy ngược 3 lô tới đa giác lô rừng.','Viết 3 phát hiện theo cấu trúc yêu cầu – bằng chứng – kết luận.'],out:'Kế hoạch + báo cáo đánh giá',hint:'Chọn mẫu có rủi ro: nhà cung cấp mới, lô có chênh lệch khối lượng, lô từ hộ nhỏ.'}},
+
+{id:'tai-chinh',st:5,m:[30,36],h:30,s:'Capstone',t:'Tài chính xanh & tích hợp ESG vào kinh doanh (capstone)',
+ why:'Slide workshop chốt: ESG không phải dự án riêng mà là cách vận hành. Đích đến của chuyên gia là gắn ESG vào kế hoạch kinh doanh, KPI và khai thác tài chính xanh, carbon.',
+ fig:{type:'steps',items:[['Nền tảng','HSE, chứng chỉ FSC'],['Đánh giá','ESDD, ESAP'],['Trọng yếu','Ma trận chủ đề'],['Hệ thống','ESMS, quy trình'],['ESG trong kinh doanh','ESAP thành AOP'],['KPI & cải tiến','Gắn đánh giá hiệu quả']]},
+ docs:[
+  ['QĐ 21/2025/QĐ-TTg – tiêu chí môi trường và danh mục phân loại xanh (PDF)','https://data.sbfnetwork.org/sites/default/files/survey-attachments/2025-08/2025_933%20%2B%20934_21-2025-Q%C4%90-TTg..pdf','VN','Đối chiếu nhóm nông – lâm nghiệp trong phụ lục'],
+  ['ICMA – Green Bond Principles','https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/green-bond-principles-gbp/','Tiêu chuẩn',''],
+  ['Convergence – case study TAFF2','https://convergence.finance/resource/tropical-asia-forest-fund-2-taff2-case-study/view','Nhà đầu tư','Cấu trúc tài chính hỗn hợp cho lâm nghiệp'],
+  ['IFC Performance Standards','https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards','Nhà đầu tư','']
+ ],
+ cr:['fsa','ifrswb','gri'],
+ know:{c:[['Khoản vay liên kết bền vững','Lãi suất gắn với KPI bền vững (ví dụ tỷ lệ gỗ có chứng chỉ, cường độ phát thải).'],['Tài chính hỗn hợp','Kết hợp vốn ưu đãi và vốn thương mại để giảm rủi ro cho nhà đầu tư tư nhân.'],['AOP','Kế hoạch hoạt động năm: nơi ESAP trở thành ngân sách, chỉ tiêu, trách nhiệm.']],
+  main:['Chuyển ESAP thành mục tiêu AOP và KPI phòng ban.','Cơ hội: tín dụng xanh, khoản vay liên kết bền vững, tín chỉ carbon, I-REC.','Truyền thông ESG không tẩy xanh.'],
+  steps:['Rà soát nền tảng hiện có.','Hoàn thiện ESDD, ESAP.','Chốt chủ đề trọng yếu.','Xây ESMS.','Đưa ESG vào AOP và ngân sách.','Theo dõi KPI, cải tiến hằng năm.']},
+ cs:{t:'Capstone: lộ trình ESG 3 năm cho doanh nghiệp gỗ',s:'Dùng khung 6 bước trong slide workshop để lập lộ trình ESG 3 năm cho một doanh nghiệp gỗ có FSC, đã có ESDD và ESAP. (Tình huống giả định.)',q:['Lộ trình 3 năm theo quý, gắn với AOP.','Đề xuất 1 khoản vay liên kết bền vững với 2 KPI.','Đề xuất 1 cơ hội carbon (dự án rừng hoặc giảm phát thải nhà máy).','Trình bày 10 slide cho ban lãnh đạo.'],out:'Lộ trình + bộ slide 10 trang',hint:'Tận dụng sản phẩm của 16 học phần trước làm phụ lục.'}}
+];
+
+// Thứ tự học: học phần trước là nền cho học phần sau
+const PLAN=[
+ ['nen-tang-esg',1,[1,1],[]],
+ ['nen-tang-khi-hau',1,[2,2],['nen-tang-esg']],
+ ['go-hop-phap',2,[3,4],['nen-tang-esg']],
+ ['fsc-fm',2,[4,5],['go-hop-phap']],
+ ['coc',2,[6,7],['fsc-fm']],
+ ['eudr',3,[8,10],['go-hop-phap','coc']],
+ ['thi-truong',3,[10,11],['eudr']],
+ ['ifc',4,[12,14],['nen-tang-esg']],
+ ['xa-hoi',4,[14,15],['ifc']],
+ ['dsh',4,[16,17],['ifc','fsc-fm']],
+ ['ghg-go',5,[18,20],['nen-tang-khi-hau']],
+ ['carbon-rung',5,[20,22],['ghg-go']],
+ ['cfp',5,[23,24],['ghg-go','carbon-rung']],
+ ['tin-chi',5,[25,27],['carbon-rung']],
+ ['bao-cao',6,[28,30],['nen-tang-esg','ghg-go','xa-hoi']],
+ ['danh-gia',6,[30,33],['coc','eudr','ghg-go']],
+ ['tai-chinh',6,[33,36],['bao-cao','tin-chi','ifc']]
+];
+PLAN.forEach(([id,st,m,pre],i)=>{const x=M.find(y=>y.id===id);x.st=st;x.m=m;x.pre=pre;x.o=i});
+M.sort((a,b)=>a.o-b.o);
+
+// Lưu theo loại: 1 văn bản, 2 chứng chỉ, 3 kiến thức, 4 case. Hiển thị theo ORDER.
+const TL={1:'Văn bản & tài liệu',2:'Khóa học & chứng chỉ',3:'Kiến thức cơ bản',4:'Case study'};
+const TS={1:'Văn bản',2:'Chứng chỉ',3:'Kiến thức',4:'Case study'};
+const ORDER=[3,1,2,4];
+const COST={free:'Miễn phí',audit:'Học miễn phí · cert trả phí',paid:'Trả phí',check:'Kiểm tra phí'};
+const SG=n=>ST[n-1];
+const P={};
+let view={v:'home',id:'',tab:0,q:'',free:false};
+const LS='hoc-esg-lamnghiep-v2';
+let mode='local',db=null,uid=null,who={name:'',state:'check'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const safeUrl=u=>/^https:\/\//.test(u)?u:'#';
+const TOTAL_H=M.reduce((s,m)=>s+m.h,0);
+const isD=k=>!!P[k]?.d;
+const mDone=m=>[1,2,3,4].filter(i=>isD(m.id+':'+i)).length;
+const mNum=m=>M.indexOf(m)+1;
+const mm=m=>m.m[0]===m.m[1]?m.m[0]:m.m[0]+'–'+m.m[1];
+function loadLocal(){try{const r=JSON.parse(localStorage.getItem(LS)||'{}');for(const k in r)P[k]=r[k]}catch(e){}}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(P))}catch(e){}}
+function openDrawer(id){go('#hp-'+id)}
+
+// ---------- figures ----------
+function figHTML(m){
+ const s=SG(m.st),f=m.fig,c=s.c,p=s.p,st=`--c:${c};--p:${p}`;
+ let h='',title='Minh họa';
+ if(f.type==='chain'){title=f.title||'Sơ đồ dòng chảy';h=`<div class="fchain" style="${st}">${f.items.map((it,i)=>`<div class="fc"><em>${i+1}</em><strong>${esc(it[0])}</strong><span>${esc(it[1])}</span></div>`).join('<i class="far">→</i>')}</div>`}
+ else if(f.type==='grid'){title=f.title||(m.id==='fsc-fm'?'10 nguyên tắc FSC':'Bảng so sánh nhanh');h=`<div class="fgrid" style="${st}">${f.items.map(it=>`<div class="fg"><strong>${esc(it[0])}</strong><span>${esc(it[1])}</span></div>`).join('')}</div>`}
+ else if(f.type==='steps'){title='Các bước';h=`<div class="figs"><div class="fsteps" style="${st}">${f.items.map((it,i)=>`<div class="fs" style="min-height:${70+i*22}px"><strong>${esc(it[0])}</strong><span>${esc(it[1])}</span></div>`).join('')}</div></div>`}
+ else if(f.type==='cycle'){title='Chu trình';h=`<div class="figs">${cycleSVG(f.items,c)}</div><ol class="fol">${f.items.map(it=>`<li><b>${esc(it[0])}:</b> ${esc(it[1])}</li>`).join('')}</ol>`}
+ else if(f.type==='coc'){title='Cùng đầu vào, 3 hệ thống kiểm soát cho 3 kết quả';h=`<div class="fcoc" style="${st}"><div class="in"><div style="width:50%;background:#1fa463">FSC 100% · 500 m³</div><div style="width:20%;background:#7cc99b">FSC Mix 70% · 200</div><div style="width:30%;background:#8d9a93">Controlled Wood · 300</div></div>
+  <div class="outs"><div class="o"><strong>Chuyển giao</strong>Trộn chung một lô → tuyên bố thấp nhất: FSC Controlled Wood.</div><div class="o"><strong>Tỷ lệ %</strong>(500 + 140) / 1.000 = 64% < 70% → không đủ dán nhãn FSC Mix.</div><div class="o"><strong>Tín dụng</strong>640 m³ tín dụng × 0,5 = 320 m³ gỗ xẻ FSC Mix Credit.</div><div class="o" style="background:#dbe8ff"><strong style="color:#1f4fbf">EUDR?</strong>Không đủ: cần tọa độ lô khai thác của toàn bộ đầu vào.</div></div><div class="cap">Số liệu giả định để luyện tập.</div></div>`}
+ else if(f.type==='map'){title='Tọa độ lô gỗ đối chiếu mốc 31/12/2020';h=`<div class="figs">${mapSVG()}</div><div class="cap">Lô A ≤ 4 ha: một điểm tọa độ. Lô B, C > 4 ha: đa giác. Lô C giao với vùng mất rừng sau 2020 → phải xác minh trước khi giao hàng. Minh họa giả định.</div>`}
+ else if(f.type==='matrix'){title='Ma trận trọng yếu kép (ví dụ minh họa)';h=`<div class="figs">${matrixSVG()}</div>`}
+ else if(f.type==='scopes'){title='Nguồn phát thải của một nhà máy gỗ';h=`<div class="figs">${scopesSVG()}</div>`}
+ else if(f.type==='pools'){title='5 bể carbon rừng + sản phẩm gỗ';h=`<div class="figs">${poolsSVG()}</div>`}
+ else if(f.type==='bars'){title='Dấu chân carbon 1 m³ gỗ keo xẻ sấy, từ nôi đến cổng (giả định)';const B=[['Trồng & khai thác',25],['Vận chuyển gỗ tròn',15],['Xẻ',22],['Sấy (điện + lò hơi)',48],['Đóng gói, ra cảng',12]];const mx=50;h=`<div class="fbars" style="${st}">${B.map(b=>`<div class="br"><span>${b[0]}</span><div class="bt" style="width:${b[1]/mx*100}%"></div><b>${b[1]} kg</b></div>`).join('')}<div class="br"><span><b>Tổng hóa thạch</b></span><div></div><b>122 kg</b></div><div class="br"><span>Carbon sinh học lưu giữ (EN 16449)</span><div class="bt neg" style="width:100%"></div><b>~900 kg</b></div></div><div class="cap">Đơn vị kg CO₂e/m³. Carbon lưu giữ báo cáo riêng, không trừ vào tổng hóa thạch. Số liệu giả định.</div>`}
+ return `<div class="fig"><h4>${esc(title)}</h4>${h}</div>`;
+}
+function cycleSVG(items,c){
+ const n=items.length,cx=320,cy=130,rx=250,ry=88;let out='',arr='';
+ const pts=items.map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/n;return [cx+rx*Math.cos(a),cy+ry*Math.sin(a)]});
+ pts.forEach((p,i)=>{const q=pts[(i+1)%n];const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2;const ang=Math.atan2(q[1]-p[1],q[0]-p[0])*180/Math.PI;arr+=`<path d="M-7,-6 L5,0 L-7,6Z" fill="${c}" transform="translate(${mx.toFixed(1)},${my.toFixed(1)}) rotate(${ang.toFixed(1)})"/>`});
+ out=`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="${c}" stroke-width="3" stroke-dasharray="6 8" opacity=".5"/>`+arr;
+ pts.forEach((p,i)=>{const below=p[1]>=cy-1;out+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="22" fill="${c}"/><text x="${p[0].toFixed(1)}" y="${(p[1]+5).toFixed(1)}" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">${i+1}</text><text x="${p[0].toFixed(1)}" y="${(below?p[1]+40:p[1]-30).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="600" fill="#10231b">${esc(items[i][0])}</text>`});
+ return `<svg viewBox="0 0 640 270" width="100%" style="min-width:520px;display:block" role="img" aria-label="Chu trình">${out}</svg>`;
+}
+function mapSVG(){
+ const panel=(x,lost)=>`<g transform="translate(${x},0)"><rect x="0" y="24" width="300" height="210" rx="12" fill="#e8efe3"/>
+  <path d="M10,40 C80,30 140,60 200,48 C250,40 290,60 290,90 L290,140 C240,150 200,130 150,140 C100,150 40,130 10,140Z" fill="#2f7d4f"/>
+  ${lost?'<path d="M150,95 C175,88 200,96 205,118 C198,138 170,140 150,132 C140,120 140,104 150,95Z" fill="#c9a26b"/>':''}
+  <rect x="20" y="160" width="70" height="56" rx="6" fill="#9fd4a8"/><rect x="100" y="168" width="90" height="50" rx="6" fill="#9fd4a8"/><rect x="200" y="160" width="80" height="58" rx="6" fill="#9fd4a8"/>
+  <circle cx="55" cy="188" r="7" fill="#3a86ff" stroke="#fff" stroke-width="2"/><text x="55" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#10231b">A</text>
+  <polygon points="104,172 186,172 186,214 104,214" fill="#3a86ff33" stroke="#3a86ff" stroke-width="2"/><text x="145" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#10231b">B</text>
+  <polygon points="152,100 200,104 202,128 160,132" fill="${lost?'#e8505b55':'#3a86ff33'}" stroke="${lost?'#e8505b':'#3a86ff'}" stroke-width="2.5"/><text x="178" y="121" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">C</text>
+  <text x="150" y="16" text-anchor="middle" font-size="13" font-weight="700" fill="#10231b">${lost?'Ảnh vệ tinh 2026':'Bản đồ rừng 31/12/2020'}</text></g>`;
+ return `<svg viewBox="0 0 640 250" width="100%" style="min-width:520px;display:block" role="img" aria-label="So sánh bản đồ 2020 và 2026">${panel(10,false)}<text x="320" y="135" text-anchor="middle" font-size="22" fill="#3a86ff">→</text>${panel(330,true)}<g transform="translate(470,60)"><rect width="150" height="26" rx="13" fill="#e8505b"/><text x="75" y="17" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Lô C: cần xác minh</text></g></svg>`;
+}
+function matrixSVG(){
+ const T=[['Nguồn gốc gỗ & EUDR',9,9,'E'],['An toàn lao động',8.2,7.4,'S'],['Khí nhà kính',7,6.4,'E',1],['Lao động thuê ngoài',7.8,5.8,'S'],['Đa dạng sinh học',7.6,4.2,'E'],['Chống tham nhũng',5.6,7.3,'G'],['Sinh kế nông hộ',6.2,3.8,'S',1],['Bụi gỗ & chất thải',6,5,'E',1],['Năng lượng',4.8,6,'E',1],['Dữ liệu & minh bạch',4.6,7.6,'G',1],['Hóa chất bảo quản',5,3,'E',1],['Nước',2.8,2.4,'E']];
+ const col={E:'#1fa463',S:'#f59e0b',G:'#3a86ff'};const X=v=>60+v/10*540,Y=v=>250-v/10*220;
+ let s=`<rect x="60" y="30" width="540" height="220" fill="#f4f7f2"/><rect x="330" y="30" width="270" height="110" fill="#fde6e8"/><line x1="60" y1="250" x2="600" y2="250" stroke="#10231b"/><line x1="60" y1="30" x2="60" y2="250" stroke="#10231b"/><text x="330" y="276" text-anchor="middle" font-size="12" fill="#10231b">Tác động ra môi trường – xã hội →</text><text x="20" y="140" font-size="12" fill="#10231b" transform="rotate(-90 20 140)" text-anchor="middle">Ảnh hưởng tài chính →</text><text x="336" y="46" font-size="12" font-weight="700" fill="#e8505b">Trọng yếu cao</text>`;
+ T.forEach(t=>{s+=`<circle cx="${X(t[1])}" cy="${Y(t[2])}" r="8" fill="${col[t[3]]}"/><text x="${t[4]?X(t[1])-11:X(t[1])+11}" y="${Y(t[2])+4}" text-anchor="${t[4]?'end':'start'}" font-size="11" fill="#10231b">${esc(t[0])}</text>`});
+ s+=`<g font-size="12" fill="#10231b"><circle cx="80" cy="14" r="6" fill="#1fa463"/><text x="90" y="18">Môi trường</text><circle cx="180" cy="14" r="6" fill="#f59e0b"/><text x="190" y="18">Xã hội</text><circle cx="260" cy="14" r="6" fill="#3a86ff"/><text x="270" y="18">Quản trị</text></g>`;
+ return `<svg viewBox="0 0 680 290" width="100%" style="min-width:560px;display:block" role="img" aria-label="Ma trận trọng yếu">${s}</svg>`;
+}
+function scopesSVG(){
+ const tag=(x,y,t,c,w)=>`<g transform="translate(${x},${y})"><rect width="${w||150}" height="24" rx="12" fill="${c}"/><text x="${(w||150)/2}" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${t}</text></g>`;
+ return `<svg viewBox="0 0 720 330" width="100%" style="min-width:600px;display:block" role="img" aria-label="Scope 1 2 3 của nhà máy gỗ">
+ <rect x="0" y="0" width="720" height="330" rx="14" fill="#f4f7f2"/>
+ <path d="M0,270 L720,270 L720,330 L0,330Z" fill="#d6e8d9"/>
+ <g transform="translate(20,150)"><path d="M0,-50 L18,0 L-18,0Z" transform="translate(30,0)" fill="#2f9d63"/><path d="M0,-40 L14,0 L-14,0Z" transform="translate(62,0)" fill="#27925f"/><rect x="26" y="0" width="8" height="18" fill="#6b4f2a"/><rect x="58" y="0" width="8" height="14" fill="#6b4f2a"/></g>
+ <g transform="translate(90,212)"><rect x="0" y="0" width="80" height="34" rx="4" fill="#e8505b"/><rect x="80" y="10" width="26" height="24" rx="3" fill="#c13e48"/><circle cx="18" cy="40" r="9" fill="#333"/><circle cx="88" cy="40" r="9" fill="#333"/><g fill="#c9a26b"><circle cx="15" cy="-6" r="9"/><circle cx="35" cy="-6" r="9"/><circle cx="55" cy="-6" r="9"/></g></g>
+ ${tag(20,290,'Scope 3 · gỗ tròn mua vào, vận chuyển','#e8505b',250)}
+ <g transform="translate(300,40)"><line x1="40" y1="0" x2="40" y2="70" stroke="#56685f" stroke-width="3"/><line x1="20" y1="10" x2="60" y2="10" stroke="#56685f" stroke-width="3"/><path d="M40,70 L60,110" stroke="#f59e0b" stroke-width="3" stroke-dasharray="5 5"/></g>
+ ${tag(360,40,'Scope 2 · điện lưới 0,6187 t/MWh','#f59e0b',230)}
+ <g transform="translate(300,140)"><rect x="0" y="20" width="230" height="110" fill="#ffffff" stroke="#10231b" stroke-width="2"/><path d="M0,20 L40,0 L40,20 L80,0 L80,20 L120,0 L120,20Z" fill="#cfd8d3" stroke="#10231b" stroke-width="2"/><rect x="170" y="-40" width="20" height="60" fill="#b7c3bc" stroke="#10231b" stroke-width="2"/>
+  <g fill="#cfd8d3" opacity=".9"><circle cx="180" cy="-52" r="10"/><circle cx="190" cy="-68" r="13"/></g>
+  <rect x="16" y="50" width="60" height="50" rx="6" fill="#ffd6c4"/><text x="46" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#10231b">Lò hơi</text>
+  <rect x="88" y="62" width="52" height="38" rx="6" fill="#dbe8ff"/><text x="114" y="85" text-anchor="middle" font-size="11" font-weight="700" fill="#10231b">Xe nâng</text>
+  <rect x="152" y="54" width="62" height="46" rx="6" fill="#e4dcff"/><text x="183" y="81" text-anchor="middle" font-size="11" font-weight="700" fill="#10231b">Điều hòa</text></g>
+ ${tag(300,290,'Scope 1 · diesel, môi chất, lò hơi','#7c5cff',230)}
+ <g transform="translate(470,94)"><rect width="200" height="38" rx="10" fill="#1fa463"/><text x="100" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">CO₂ sinh học từ mùn cưa</text><text x="100" y="31" text-anchor="middle" font-size="11" fill="#fff">báo cáo riêng, ngoài Scope</text></g>
+ <g transform="translate(580,200)"><path d="M0,30 L110,30 L95,52 L12,52Z" fill="#3a86ff"/><rect x="30" y="8" width="20" height="22" fill="#e8505b"/><rect x="54" y="12" width="20" height="18" fill="#f59e0b"/><path d="M-10,62 C20,56 60,68 120,60" stroke="#3a86ff" stroke-width="2" fill="none"/></g>
+ ${tag(560,290,'Scope 3 · vận tải biển','#e8505b',145)}
+ </svg>`;
+}
+function poolsSVG(){
+ const lab=(x,y,n,t,s)=>`<g transform="translate(${x},${y})"><circle r="13" fill="#e8505b"/><text y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">${n}</text><text x="20" y="0" font-size="13" font-weight="700" fill="#10231b">${t}</text><text x="20" y="16" font-size="11" fill="#3b4740">${s}</text></g>`;
+ return `<svg viewBox="0 0 720 340" width="100%" style="min-width:600px;display:block" role="img" aria-label="5 bể carbon rừng">
+ <rect width="720" height="340" rx="14" fill="#eef6ff"/>
+ <rect y="230" width="720" height="110" fill="#8b6b45"/><rect y="222" width="720" height="14" fill="#c9a26b"/>
+ <g transform="translate(200,0)"><ellipse cx="0" cy="90" rx="95" ry="70" fill="#2f9d63"/><ellipse cx="-50" cy="120" rx="60" ry="45" fill="#27925f"/><ellipse cx="55" cy="118" rx="60" ry="45" fill="#27925f"/><rect x="-12" y="140" width="24" height="90" fill="#6b4f2a"/>
+  <path d="M0,232 C-20,260 -60,270 -90,290 M0,232 C10,265 30,285 60,300 M0,232 C-5,270 -10,300 -15,325" stroke="#d9c3a0" stroke-width="5" fill="none"/></g>
+ <g transform="translate(330,200)"><rect width="70" height="14" rx="7" fill="#7a5a36" transform="rotate(-8)"/></g>
+ <g transform="translate(560,170)"><rect x="0" y="0" width="110" height="16" fill="#e0b97c"/><rect x="0" y="18" width="110" height="16" fill="#d4ab6c"/><rect x="0" y="36" width="110" height="16" fill="#e0b97c"/></g>
+ ${lab(310,60,1,'Sinh khối trên mặt đất','thân, cành, lá: đo D, H')}
+ ${lab(310,300,2,'Sinh khối dưới mặt đất','rễ ≈ trên mặt đất × tỷ lệ R')}
+ ${lab(420,190,3,'Gỗ chết','cây đổ, gốc chặt')}
+ ${lab(420,236,4,'Thảm mục','lá, cành rơi')}
+ ${lab(520,292,5,'Carbon hữu cơ trong đất','tầng 0–30 cm')}
+ <g transform="translate(560,150)"><text font-size="13" font-weight="700" fill="#10231b">+ Sản phẩm gỗ (HWP)</text></g>
+ <g transform="translate(495,26)"><rect width="210" height="62" rx="10" fill="#ffffff"/><text x="12" y="24" font-size="13" font-weight="700" fill="#10231b">C = sinh khối khô × 0,47</text><text x="12" y="46" font-size="13" font-weight="700" fill="#e8505b">CO₂ = C × 44/12</text></g>
+ </svg>`;
+}
+
+// ---------- hero map ----------
+const PTS=M.map((_,i)=>{const n=M.length,x=Math.round(60+i*(1090/(n-1)));return i===n-1?[x,140]:[x,i%2?205:250]});
+function pathD(pts){let d=`M${pts[0][0]},${pts[0][1]}`;for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;d+=` C${p1[0]+(p2[0]-p0[0])/6},${p1[1]+(p2[1]-p0[1])/6} ${p2[0]-(p3[0]-p1[0])/6},${p2[1]-(p3[1]-p1[1])/6} ${p2[0]},${p2[1]}`}return d}
+const tree=(x,y,s,c)=>`<g transform="translate(${x},${y}) scale(${s})"><rect x="-3" y="0" width="6" height="14" fill="#6b4f2a"/><path d="M0,-34 L16,0 L-16,0Z" fill="${c}"/><path d="M0,-48 L12,-20 L-12,-20Z" fill="${c}"/></g>`;
+const turbine=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><rect x="-2" y="0" width="4" height="70" fill="#e8f2ec"/><g class="blade"><path d="M0,0 L-4,-34 L0,-38 L4,-34Z" fill="#fff"/><path d="M0,0 L-4,-34 L0,-38 L4,-34Z" fill="#fff" transform="rotate(120)"/><path d="M0,0 L-4,-34 L0,-38 L4,-34Z" fill="#fff" transform="rotate(240)"/></g><circle r="4" fill="#cfe0d6"/></g>`;
+function scenery(){
+ return `<style>.blade{animation:spin 6s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}.cl{animation:dr 40s linear infinite}@keyframes dr{from{transform:translateX(-80px)}to{transform:translateX(80px)}}.sm{animation:up 5s ease-in-out infinite}@keyframes up{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(-8px);opacity:.25}}</style>
+ <circle cx="1060" cy="62" r="34" fill="#ffd166"/><circle cx="1060" cy="62" r="50" fill="#ffd166" opacity=".15"/>
+ <g class="cl" fill="#ffffff" opacity=".18"><ellipse cx="200" cy="60" rx="60" ry="14"/><ellipse cx="240" cy="50" rx="40" ry="14"/><ellipse cx="640" cy="42" rx="70" ry="13"/><ellipse cx="900" cy="80" rx="50" ry="11"/></g>
+ <path d="M0,170 C150,120 260,150 380,135 C520,118 640,160 780,130 C920,100 1060,140 1200,110 L1200,330 L0,330Z" fill="#14503d"/>
+ <path d="M0,215 C180,175 320,210 480,190 C640,170 800,215 960,185 C1060,168 1140,182 1200,175 L1200,330 L0,330Z" fill="#1b6a4f"/>
+ <path d="M0,270 C200,245 420,280 640,262 C860,244 1020,275 1200,255 L1200,330 L0,330Z" fill="#237d5c"/>
+ ${tree(30,160,1,'#2fa36b')}${tree(85,150,.8,'#27925f')}${tree(115,165,.9,'#2fbf71')}${tree(255,170,.9,'#2fa36b')}${tree(20,300,1.1,'#2fa36b')}${tree(180,300,.9,'#2fbf71')}${tree(780,165,.8,'#2fa36b')}${tree(820,160,.9,'#27925f')}${tree(850,170,.7,'#2fbf71')}
+ <g transform="translate(395,118)"><rect x="0" y="20" width="60" height="34" fill="#e0b97c"/><rect x="0" y="0" width="60" height="18" fill="#c9a26b"/><rect x="66" y="26" width="34" height="28" fill="#3a86ff"/><text x="30" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#6b4f2a">GỖ</text></g>
+ <g transform="translate(520,120)"><rect x="0" y="20" width="70" height="40" fill="#cfd8d3"/><rect x="10" y="-10" width="12" height="30" fill="#b7c3bc"/><rect x="8" y="34" width="12" height="10" fill="#7f9a8c"/><rect x="30" y="34" width="12" height="10" fill="#7f9a8c"/><rect x="52" y="34" width="12" height="10" fill="#7f9a8c"/><g class="sm" fill="#e9f3ee"><circle cx="16" cy="-20" r="8"/><circle cx="24" cy="-32" r="10"/></g></g>
+ ${turbine(960,90,.9)}${turbine(1010,110,.7)}${turbine(1130,80,1)}`;
+}
+function renderMap(){
+ const curM=M.find(m=>mDone(m)<4),cur=curM?M.indexOf(curM):M.length;
+ let lastDone=-1;for(let i=0;i<M.length;i++){if(mDone(M[i])===4)lastDone=i;else break}
+ const full=pathD(PTS),prog=lastDone>=0?pathD(PTS.slice(0,Math.min(M.length,lastDone+2))):'';
+ let ms='';
+ M.forEach((m,i)=>{const [x,y]=PTS[i],d=mDone(m),c=SG(m.st).c,done=d===4,here=i===cur,ly=(i%2||i===M.length-1)?y-30:y+40;
+  ms+=`<g class="ms" tabindex="0" role="button" data-open="${m.id}" aria-label="Học phần ${i+1}: ${esc(m.t)}, ${d}/4 bước">
+   ${here?`<circle cx="${x}" cy="${y}" r="20" fill="#ffd166" class="pulse"/>`:''}
+   <circle class="dot" cx="${x}" cy="${y}" r="19" fill="${done?c:'#fff'}" stroke="${c}" stroke-width="4"/>
+   ${d&&!done?`<circle cx="${x}" cy="${y}" r="19" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="${d/4*119.4} 200" transform="rotate(-90 ${x} ${y})"/>`:''}
+   <text x="${x}" y="${y+5}" text-anchor="middle" font-size="15" font-weight="700" fill="${done?'#fff':'#10231b'}">${done?'✓':i+1}</text>
+   <text x="${x}" y="${ly}" text-anchor="middle" font-size="13" font-weight="600" fill="#eef7f1" paint-order="stroke" stroke="#0e3b2e" stroke-width="4">${esc(m.s)}</text></g>`});
+ const fx=PTS[Math.min(cur,M.length-1)],up=(cur%2||cur===M.length-1);
+ const flag=cur<M.length?`<g transform="translate(${fx[0]+(up?30:-8)},${fx[1]-(up?44:62)})"><rect x="0" y="0" width="3" height="40" fill="#fff"/><path d="M3,0 L60,0 L52,10 L60,20 L3,20Z" fill="#ffd166"/><text x="8" y="15" font-size="11" font-weight="700" fill="#10231b">Bạn ở đây</text></g>`:'';
+ const firsts=ST.map(s=>M.findIndex(m=>m.st===s.n));
+ const signs=firsts.map((i,k)=>{const [x]=PTS[i];return `<g transform="translate(${x-(k===ST.length-1?60:34)},${k%2?118:102})"><rect width="68" height="22" rx="11" fill="${ST[k].c}"/><text x="34" y="15" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Chặng ${k+1}</text></g>`}).join('');
+ $('map').innerHTML=scenery()+signs+`<path d="${full}" fill="none" stroke="#c9b98f" stroke-width="22" stroke-linecap="round"/><path d="${full}" fill="none" stroke="#e6d9b4" stroke-width="16" stroke-linecap="round"/>${prog?`<path d="${prog}" fill="none" stroke="#2fd17e" stroke-width="16" stroke-linecap="round"/>`:''}<path d="${full}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="8 10" opacity=".8"/>`+ms+flag;
+}
+
+
+
+// ---------- home ----------
+function mText(m){return [m.t,m.s,m.why,m.know.c.map(x=>x.join(' ')).join(' '),m.know.main.join(' '),m.docs.map(d=>d[0]+' '+d[3]).join(' '),m.cr.map(id=>C[id].t+' '+C[id].by).join(' '),m.cs.t].join(' ').toLowerCase()}
+function renderHome(){
+ const q=view.q.trim().toLowerCase();let hits=0;
+ $('stages').innerHTML=ST.map(s=>{const ms=M.filter(m=>m.st===s.n),d=ms.reduce((a,m)=>a+mDone(m),0),pc=Math.round(d/(ms.length*4)*100);
+  return `<div class="stage"><div class="sl"><span class="badge" style="background:${s.c}">Chặng ${s.n} · ${s.m}</span><h3>${esc(s.t)}</h3><p>${esc(s.g)}</p><div class="pb"><i style="width:${pc}%;background:${s.c}"></i></div><small>${d}/${ms.length*4} bước · ${pc}%</small></div>
+  <div class="mods">${ms.map(m=>{const md=mDone(m),hit=!q||mText(m).includes(q);if(q&&hit)hits++;return `<a class="mc${hit?'':' dim'}" href="#hp-${m.id}"><span class="no" style="border-color:${s.c};${md===4?`background:${s.c};color:#fff`:`color:${s.c}`}">${md===4?'✓':mNum(m)}</span><span><b>${esc(m.t)}</b><small>T${mm(m)} · ~${m.h} giờ${(m.pre||[]).length?' · sau học phần '+m.pre.map(id=>mNum(M.find(x=>x.id===id))).join(', '):' · bắt đầu tại đây'}</small><span class="dots">${ORDER.map(i=>`<i style="${isD(m.id+':'+i)?'background:'+s.c:''}" title="${TL[i]}"></i>`).join('')}</span></span></a>`}).join('')}</div></div>`}).join('');
+ $('qn').textContent=q?`${hits} học phần khớp`:'';
+}
+function renderStats(){
+ let dh=0,dn=0;M.forEach(m=>{const d=mDone(m);dn+=d;dh+=m.h*d/4});
+ const pct=Math.round(dh/TOTAL_H*100),cert=Object.keys(C).filter(id=>isD('c:'+id)).length,nc=M.filter(m=>P[m.id+':n']?.n?.trim()).length;
+ $('pct').textContent=pct+'%';$('ring').style.setProperty('--p',pct);
+ $('sDone').textContent=dn+'/'+(M.length*4);$('sMod').textContent=M.filter(m=>mDone(m)===4).length+'/'+M.length;
+ $('sCert').textContent=cert+'/'+Object.keys(C).length;$('sHrs').textContent=Math.round(TOTAL_H-dh)+' giờ';
+ $('tCert').textContent=cert+'/'+Object.keys(C).length;$('tNote').textContent=nc;
+ const nx=M.find(m=>mDone(m)<4);
+ if(nx){const t=ORDER.find(i=>!isD(nx.id+':'+i));$('nextBtn').textContent=dn?'Học tiếp →':'Bắt đầu học phần đầu tiên →';$('nextName').textContent=`Tiếp theo: học phần ${mNum(nx)} · ${nx.t} · bước ${ORDER.indexOf(t)+1}: ${TL[t]}`}
+ else{$('nextBtn').textContent='Đã hoàn thành lộ trình';$('nextName').textContent=''}
+ renderMap();
+}
+
+// ---------- lesson ----------
+function addBtn(text){return `<button type="button" class="addn" data-add="${esc(text)}" title="Chép vào ghi chú">+ Ghi</button>`}
+function paneHTML(m,t){
+ const ty=ORDER[t],k=m.id+':'+ty,done=isD(k),s=SG(m.st),B=`Bước ${t+1} · `;let h='';
+ if(ty===1){h=`<h3>${B}Văn bản & tài liệu</h3><p class="hint">Đã nắm khái niệm ở bước 1, giờ đọc văn bản gốc theo thứ tự. Nhãn VN là văn bản Việt Nam, EU là văn bản châu Âu.</p>${m.id==='eudr'?'<div class="callout"><b>Cập nhật so với slide workshop:</b> EUDR áp dụng từ 30/12/2026 cho doanh nghiệp lớn, vừa và doanh nghiệp nhỏ ngành gỗ; 30/06/2027 cho doanh nghiệp nhỏ, siêu nhỏ ngoài ngành gỗ.</div>':''}${m.docs.map(d=>`<a class="lk" href="${safeUrl(d[1])}" target="_blank" rel="noopener"><span class="tag ${d[2]==='VN'?'VN':d[2]==='EU'?'EU':''}">${esc(d[2])}</span><span>${esc(d[0])}${d[3]?`<small>${esc(d[3])}</small>`:''}</span></a>`).join('')}`}
+ else if(ty===2){h=`<h3>${B}Khóa học & chứng chỉ</h3><p class="hint">Tick khi bạn đã hoàn thành khóa. Tiến độ đồng bộ với trang Chứng chỉ.</p>${m.crNote?`<div class="cn">${esc(m.crNote)}</div>`:''}${m.cr.map(id=>{const c=C[id];return `<div class="course"><label class="ck"><input type="checkbox" data-cert="${id}" ${isD('c:'+id)?'checked':''} aria-label="Đã hoàn thành: ${esc(c.t)}"></label><div><a href="${safeUrl(c.u)}" target="_blank" rel="noopener">${esc(c.t)}</a><small>${esc(c.by)} · ${esc(c.h)}</small><small>${esc(c.cert)}</small><span class="cost ${c.cost}">${COST[c.cost]}</span></div></div>`}).join('')}`}
+ else if(ty===3){h=`<h3>${B}Kiến thức cơ bản</h3><p class="hint">Bắt đầu từ đây: khái niệm, nội dung chính và quy trình. Bấm “+ Ghi” để chép nhanh một ý vào sổ ghi chú bên cạnh.</p><h4>Khái niệm</h4><div class="defs">${m.know.c.map(x=>`<div class="def"><b>${esc(x[0])}</b><span>${esc(x[1])}</span>${addBtn(x[0]+': '+x[1])}</div>`).join('')}</div><h4>Nội dung chính</h4>${m.know.main.map(x=>`<div class="li"><span>${esc(x)}</span>${addBtn(x)}</div>`).join('')}<h4>Các bước thực hiện</h4><ol class="tl">${m.know.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><button type="button" class="addn" style="position:static" data-add="${esc('Các bước: '+m.know.steps.map((x,i)=>(i+1)+') '+x).join(' '))}">+ Ghi cả quy trình</button>`}
+ else{const c=m.cs;h=`<div class="case"><h3>${B}Case study: ${esc(c.t)}</h3><div class="sce">${esc(c.s)}</div><b>Nhiệm vụ</b><ol>${c.q.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div><b>Sản phẩm nộp:</b> ${esc(c.out)}</div><details><summary>Gợi ý / đáp số tham khảo</summary><p style="margin:8px 0 0">${esc(c.hint)}</p></details></div>`}
+ const nxt=t<3?`Xong bước ${t+1} → sang bước ${t+2}: ${TS[ORDER[t+1]]}`:'Xong học phần này';
+ return h+`<div class="navb">${t>0?`<button type="button" class="btn o" data-tab="${t-1}">← Bước ${t}</button>`:''}<button type="button" class="btn ${done?'o':'c'}" data-part="${k}">${done?'✓ Đã xong · bỏ đánh dấu':nxt}</button>${done&&t<3?`<button type="button" class="btn o" data-tab="${t+1}">Bước ${t+2} →</button>`:''}</div>`;
+}
+function renderLessonParts(){
+ const m=M.find(x=>x.id===view.id);if(!m)return;const s=SG(m.st);
+ $('lStep').innerHTML=ORDER.map((ty,i)=>`<button type="button" class="sp${isD(m.id+':'+ty)?' ok':''}" data-tab="${i}" role="tab" aria-selected="${view.tab===i}" ${view.tab===i?'aria-current="step"':''}><em>${isD(m.id+':'+ty)?'✓':i+1}</em><span>${TS[ty]}</span></button>`).join('');
+ $('lPane').innerHTML=paneHTML(m,view.tab);
+ $('lChk').innerHTML=ORDER.map((ty,i)=>`<button type="button" class="${isD(m.id+':'+ty)?'ok':''}" data-tab="${i}"><em>${isD(m.id+':'+ty)?'✓':i+1}</em>${TL[ty]}</button>`).join('');
+}
+function renderLesson(){
+ const m=M.find(x=>x.id===view.id);if(!m){go('#lo-trinh');return}const s=SG(m.st),i=M.indexOf(m);
+ document.body.style.setProperty('--c',s.c);
+ $('lBand').style.background=s.p;
+ $('lCrumb').textContent=`Chặng ${m.st}: ${s.t} / Học phần ${mNum(m)}`;
+ $('lTitle').textContent=m.t;$('lWhy').textContent=m.why;
+ const pre=(m.pre||[]).map(id=>M.find(x=>x.id===id)).filter(Boolean),nxtM=M.filter(x=>(x.pre||[]).includes(m.id));
+ $('lMeta').innerHTML=`<span>Tháng ${mm(m)}</span><span>~${m.h} giờ</span><span>${m.docs.length} tài liệu</span><span>${m.cr.length} khóa học</span>`;
+ $('lPre').innerHTML=(pre.length?`<div><b>Nên học trước:</b> ${pre.map(x=>`<a href="#hp-${x.id}">${mNum(x)}. ${esc(x.t)}${mDone(x)===4?' ✓':''}</a>`).join(' · ')}</div>`:'<div><b>Học phần khởi đầu:</b> không cần học trước học phần nào.</div>')+(nxtM.length?`<div><b>Là nền cho:</b> ${nxtM.map(x=>`<a href="#hp-${x.id}">${mNum(x)}. ${esc(x.t)}</a>`).join(' · ')}</div>`:'');
+ $('lFig').innerHTML=figHTML(m);
+ $('nNo').textContent=mNum(m);
+ const p=M[i-1],n=M[i+1];
+ $('lNav').innerHTML=(p?`<a href="#hp-${p.id}"><small>← Học phần ${i}</small><b>${esc(p.t)}</b></a>`:'<span></span>')+(n?`<a href="#hp-${n.id}"><small>Học phần ${i+2} →</small><b>${esc(n.t)}</b></a>`:'');
+ const nt=$('nt'),v=P[m.id+':n'];nt.dataset.nt=m.id+':n';nt.value=v?.n||'';updCount();
+ $('nSaved').textContent=v?.t?savedLabel(v.t):'';
+ renderLessonParts();
+}
+function savedLabel(t){const d=new Date(t);return (mode==='db'?'Đã lưu vào tài khoản · ':'Đã lưu trên trình duyệt · ')+d.toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'})}
+function updCount(){$('nCount').textContent=$('nt').value.length+' ký tự'}
+
+// ---------- other pages ----------
+function courseRow(id){const c=C[id];return `<div class="crow${view.free&&c.cost!=='free'?' off':''}"><label class="ck"><input type="checkbox" data-cert="${id}" ${isD('c:'+id)?'checked':''} aria-label="Đã hoàn thành: ${esc(c.t)}"></label><div><a href="${safeUrl(c.u)}" target="_blank" rel="noopener">${esc(c.t)}</a><small>${esc(c.by)} · ${esc(c.h)} · ${esc(c.cert)}</small></div><span class="cost ${c.cost}">${COST[c.cost]}</span></div>`}
+function renderGoals(){$('goals').innerHTML=G.map((g,i)=>{const n=g.c.filter(id=>isD('c:'+id)).length;return `<article class="goal"><header><h3>Mục tiêu ${i+1}: ${esc(g.t)}</h3><span class="gm">${g.m} · ${n}/${g.c.length} khóa</span></header><p>${esc(g.why)}</p>${g.c.map(courseRow).join('')}</article>`}).join('')}
+function renderLib(){
+ const groups=[['Văn bản Việt Nam',['VN'],'#da251d'],['EU & thị trường',['EU','Quốc tế'],'#1f4fbf'],['Tiêu chuẩn & chứng chỉ',['Tiêu chuẩn'],'#1fa463'],['IFC & nhà đầu tư',['Nhà đầu tư'],'#f59e0b'],['Hướng dẫn, công cụ, phân tích',['Hướng dẫn','Công cụ','Phân tích'],'#7c5cff'],['Tin tức',['Báo chí'],'#56685f']];
+ const seen={};M.forEach(m=>m.docs.forEach(d=>{if(!seen[d[1]])seen[d[1]]={d,ms:[]};if(!seen[d[1]].ms.includes(m))seen[d[1]].ms.push(m)}));
+ const all=Object.values(seen);$('tLib').textContent=all.length;
+ $('lib').innerHTML=groups.map(g=>{const it=all.filter(x=>g[1].includes(x.d[2]));if(!it.length)return'';return `<div class="libc"><h3><i style="background:${g[2]}"></i>${g[0]}</h3>${it.map(x=>`<a href="${safeUrl(x.d[1])}" target="_blank" rel="noopener"><b>${esc(x.d[0])}</b><span>${x.d[3]?esc(x.d[3])+' · ':''}Học phần ${x.ms.map(mNum).join(', ')}</span></a>`).join('')}</div>`}).join('');
+}
+function renderNotes(){
+ const ns=M.filter(m=>P[m.id+':n']?.n?.trim());const box=$('nb');box.innerHTML='';
+ if(!ns.length){box.innerHTML='<p class="empty">Chưa có ghi chú nào. Mở một học phần và viết vào sổ ghi chú ở cột bên phải.</p>';return}
+ ns.forEach(m=>{const v=P[m.id+':n'];const a=document.createElement('a');a.className='nbi';a.href='#hp-'+m.id;const h=document.createElement('h4');h.textContent=mNum(m)+'. '+m.t;const p=document.createElement('p');p.textContent=v.n;const s=document.createElement('small');s.textContent=v.t?savedLabel(v.t):'';a.append(h,p,s);box.append(a)});
+}
+
+// ---------- routing ----------
+const VIEWS={home:'vHome',lesson:'vLesson',cert:'vCert',lib:'vLib',notes:'vNotes'};
+function route(){
+ const h=location.hash.slice(1);let v='home',id='';
+ if(h.startsWith('hp-')&&M.some(m=>m.id===h.slice(3))){v='lesson';id=h.slice(3)}
+ else if(h==='chung-chi')v='cert';else if(h==='thu-vien')v='lib';else if(h==='so-tay')v='notes';
+ const changed=v!==view.v||id!==view.id;
+ if(v==='lesson'&&id!==view.id){const m=M.find(x=>x.id===id);const f=ORDER.findIndex(i=>!isD(m.id+':'+i));view.tab=f<0?0:f}
+ view.v=v;view.id=id;show(changed);
+}
+function show(scroll){
+ for(const k in VIEWS)$(VIEWS[k]).hidden=k!==view.v;
+ document.body.classList.toggle('home',view.v==='home');document.body.classList.toggle('lesson',view.v==='lesson');
+ document.querySelectorAll('[data-nav]').forEach(a=>{const on=a.dataset.nav===view.v||(view.v==='lesson'&&a.dataset.nav==='home');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ if(view.v==='home'){renderHome()}else if(view.v==='lesson'){renderLesson()}else if(view.v==='cert'){renderGoals()}else if(view.v==='lib'){renderLib()}else{renderNotes()}
+ if(view.v==='home'&&location.hash==='#lo-trinh'){requestAnimationFrame(()=>$('lo-trinh').scrollIntoView())}else if(scroll)window.scrollTo(0,0);
+ snap();
+}
+function go(h){if(location.hash===h)route();else location.hash=h}
+addEventListener('hashchange',route);
+
+// ---------- account & persistence ----------
+function initials(n){const p=(n||'').trim().split(/\s+/);return p.length?(p[p.length-1][0]||'?').toUpperCase():'?'}
+function setAcct(){
+ const n=who.name,ini=n?initials(n):'?';let top,sub;
+ if(who.state==='db'){top=(n||'Bạn')+' · lưu vào tài khoản Claude';sub='Ghi chú và tiến độ nằm trong vùng riêng của tài khoản bạn; người khác, kể cả chủ trang, không đọc được. Mở trên máy khác vẫn còn.'}
+ else if(who.state==='view'){top=(n||'Bạn')+' · tài khoản chỉ có quyền Xem';sub='Với quyền Xem, trang không ghi được vào tài khoản; ghi chú tạm lưu trên trình duyệt này. Nhờ chủ trang cấp quyền Contributor để lưu vào tài khoản.'}
+ else if(who.state==='local'){top='Lưu trên trình duyệt này';sub='Ghi chú và tiến độ lưu trong trình duyệt bạn đang dùng (không gửi đi đâu). Dùng nút Xuất / Nhập dữ liệu ở trang Sổ tay để sao lưu hoặc chuyển sang máy khác.'}
+ else if(who.state==='out'){top='Chưa đăng nhập';sub='Đăng nhập Claude để lưu ghi chú vào tài khoản của bạn; hiện chỉ lưu trên trình duyệt này.'}
+ else{top='Đang kiểm tra tài khoản…';sub=''}
+ $('acctI').textContent=who.state==='db'||who.state==='view'?ini:who.state==='out'?'?':who.state==='local'?'✓':'…';document.body.classList.toggle('standalone',who.state==='local');$('acctT').textContent=top;
+ $('wI').textContent=$('acctI').textContent;$('wN').textContent=top;$('wS').textContent=sub;
+ $('store').innerHTML='';const b=document.createElement('span');b.textContent=sub||'Đang kết nối nơi lưu tiến độ…';$('store').append(b);
+}
+const busy={},again={};
+const docId=k=>k.replace(/[:/]/g,'__');
+async function push(k){
+ saveLocal();if(mode!=='db')return;
+ if(busy[k]){again[k]=1;return}busy[k]=1;
+ try{await db.doc(`data/users/${uid}/${docId('v2_'+k)}`).set({id:k,v:2,d:!!P[k]?.d,n:P[k]?.n||'',t:P[k]?.t||Date.now()})}
+ catch(e){if(e&&e.code==='invalid_argument'){mode='local';who.state='view';setAcct()}}
+ busy[k]=0;if(again[k]){again[k]=0;push(k)}
+}
+async function connect(){
+ const timer=setTimeout(()=>{if(who.state==='check'){who.state='out';setAcct()}},10000);
+ try{
+  const c=window.claude;if(!c||!c.use){clearTimeout(timer);who.state='local';setAcct();return}
+  const [d,u]=await Promise.all([c.use('db'),c.use('user')]);
+  if(!d||!u){clearTimeout(timer);who.state='out';setAcct();return}
+  const id=await u.id();if(!id){clearTimeout(timer);who.state='out';setAcct();return}
+  db=d;uid=id;
+  try{const ps=await u.profiles([id]);who.name=ps?.[id]?.name||''}catch(e){}
+  let cw=null;try{cw=await u.can('data.write')}catch(e){}
+  if(cw===false){clearTimeout(timer);who.state='view';setAcct();return}
+  let first=true;
+  db.collection('data/users/'+uid).onSnapshot(snap=>{
+   clearTimeout(timer);if(who.state!=='view'){mode='db';who.state='db'}setAcct();const seen=new Set();
+   snap.docs.forEach(ds=>{const v=ds.data();if(v.v!==2||!v.id)return;const k=v.id;seen.add(k);
+    const cur=P[k];if(!cur||!cur.t||(v.t||0)>=cur.t)P[k]={d:!!v.d,n:v.n||'',t:v.t||0}});
+   if(first&&!snap.metadata?.fromCache){first=false;Object.keys(P).forEach(k=>{if(!seen.has(k)&&(P[k].d||P[k].n))push(k)})}
+   saveLocal();refresh();
+  },err=>{clearTimeout(timer);mode='local';who.state='out';setAcct()});
+ }catch(e){clearTimeout(timer);who.state='out';setAcct()}
+}
+function refresh(){
+ renderStats();
+ if(view.v==='home')renderHome();
+ else if(view.v==='lesson'){const nt=$('nt'),k=nt.dataset.nt;if(document.activeElement!==nt){nt.value=P[k]?.n||'';updCount()}if(P[k]?.t)$('nSaved').textContent=savedLabel(P[k].t);renderLessonParts()}
+ else if(view.v==='cert')renderGoals();else if(view.v==='notes')renderNotes();
+}
+
+// ---------- events ----------
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2600)}
+let nTimer=null;
+function saveNote(){const nt=$('nt'),k=nt.dataset.nt;if(!k)return;P[k]={...(P[k]||{}),n:nt.value,t:Date.now()};$('nSaved').textContent='Đang lưu…';updCount();clearTimeout(nTimer);nTimer=setTimeout(()=>{push(k);$('nSaved').textContent=savedLabel(P[k].t);renderStats()},900)}
+document.addEventListener('input',e=>{
+ if(e.target.id==='q'){view.q=e.target.value;renderHome();snap();return}
+ if(e.target.id==='nt')saveNote();
+});
+document.addEventListener('change',e=>{
+ const id=e.target.dataset?.cert;if(!id)return;
+ const k='c:'+id;P[k]={...(P[k]||{}),d:e.target.checked,t:Date.now()};
+ if(e.target.checked)toast('Thêm vào hồ sơ: '+C[id].t);
+ renderStats();if(view.v==='cert')renderGoals();push(k);
+});
+document.addEventListener('click',e=>{
+ const ad=e.target.closest('[data-add]');
+ if(ad){const nt=$('nt');const add='• '+ad.dataset.add;nt.value=(nt.value.trim()?nt.value.replace(/\s*$/,'')+'\n':'')+add+'\n';saveNote();ad.textContent='✓ Đã ghi';setTimeout(()=>{ad.textContent=ad.dataset.add.startsWith('Các bước')?'+ Ghi cả quy trình':'+ Ghi'},1400);return}
+ const pt=e.target.closest('[data-part]');
+ if(pt){const k=pt.dataset.part,m=M.find(x=>k.startsWith(x.id+':')),before=mDone(m),was=isD(k);P[k]={...(P[k]||{}),d:!was,t:Date.now()};
+  if(!was){if(before===3&&mDone(m)===4)toast(`Hoàn thành học phần ${mNum(m)}: ${m.t}!`);else toast('Xong một bước. Tiếp tục nào!');
+   const di=ORDER.indexOf(+k.split(':')[1]);if(di<3)view.tab=di+1}
+  push(k);renderStats();renderLessonParts();$('lStep').scrollIntoView({block:'start'});snap();return}
+ const tb=e.target.closest('[data-tab]');if(tb){view.tab=+tb.dataset.tab;renderLessonParts();$('lStep').scrollIntoView({block:'start'});snap();return}
+ if(e.target.closest('#freeOnly')){view.free=!view.free;$('freeOnly').setAttribute('aria-pressed',view.free);renderGoals();snap();return}
+ if(e.target.closest('#nextBtn')){const nx=M.find(m=>mDone(m)<4);if(nx)go('#hp-'+nx.id);return}
+ if(e.target.closest('#nStamp')){const nt=$('nt');const d=new Date().toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit',year:'numeric'});nt.value=(nt.value.trim()?nt.value.replace(/\s*$/,'')+'\n\n':'')+'— '+d+' —\n';saveNote();nt.focus();return}
+ if(e.target.closest('#fab')){$('noteBox').scrollIntoView({block:'start'});setTimeout(()=>$('nt').focus(),300);return}
+ if(e.target.closest('#nCopy')){navigator.clipboard.writeText($('nt').value).then(()=>toast('Đã sao chép ghi chú'),()=>toast('Trình duyệt chặn sao chép'));return}
+ const ms=e.target.closest('.ms[data-open]');if(ms){go('#hp-'+ms.dataset.open);return}
+});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.ms')){e.preventDefault();go('#hp-'+e.target.dataset.open)}});
+$('expData').addEventListener('click',()=>{
+ const blob=new Blob([JSON.stringify({app:'hoc-esg-lamnghiep',v:2,exported:new Date().toISOString(),data:P},null,1)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='hoc-esg-lamnghiep-tien-do.json';document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+ $('copyMsg').textContent='Đã xuất file dữ liệu.';
+});
+$('impFile').addEventListener('change',async e=>{
+ const f=e.target.files&&e.target.files[0];if(!f)return;
+ try{const j=JSON.parse(await f.text());const d=j&&j.data;if(!d||typeof d!=='object')throw 0;let n=0;
+  for(const k in d){const v=d[k];if(!v||typeof v!=='object')continue;const cur=P[k];if(!cur||!cur.t||(+v.t||0)>=cur.t){P[k]={d:!!v.d,n:typeof v.n==='string'?v.n:'',t:+v.t||Date.now()};n++}}
+  saveLocal();refresh();renderNotes();$('copyMsg').textContent='Đã nhập '+n+' mục.'}
+ catch(err){$('copyMsg').textContent='File không đúng định dạng dữ liệu của trang này.'}
+ e.target.value='';
+});
+$('copyAll').addEventListener('click',async()=>{
+ const ns=M.filter(m=>P[m.id+':n']?.n?.trim());
+ const txt=ns.map(m=>`${mNum(m)}. ${m.t}\n${P[m.id+':n'].n}`).join('\n\n');
+ try{await navigator.clipboard.writeText(txt||'(chưa có ghi chú)');$('copyMsg').textContent='Đã sao chép '+ns.length+' ghi chú.'}catch(e){$('copyMsg').textContent='Trình duyệt chặn sao chép. Hãy chọn và sao chép thủ công.'}
+});
+
+function snap(){window.claude?.hot?.snapshot?.(()=>({q:view.q,tab:view.tab,free:view.free,id:view.id}))}
+function start(d){
+ loadLocal();
+ if(d&&typeof d==='object'){view.q=d.q||'';view.free=!!d.free}
+ $('q').value=view.q;$('freeOnly').setAttribute('aria-pressed',view.free);
+ setAcct();renderLib();renderStats();route();
+ if(d&&d.id&&d.id===view.id&&typeof d.tab==='number'){view.tab=d.tab;renderLessonParts()}
+ connect();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
